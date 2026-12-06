@@ -5,6 +5,7 @@
 - 株価終値は `price_data.md` を所与とした。2330.TW、為替、ASML.AS、SKHY は Yahoo Finance chart API から 2026-12-06 に取得し直した(二次データ)。
 - 読み方の制約: TSMC の PDF 2 本は保存された PDF を `pdftotext` で全文テキスト化して読んだ。SEC の HTML は WebFetch(小型モデル経由)で読み、重要な数値は質問を絞って 2 回読んだ。Broadcom の 10-Q 本文は WebFetch が約 62,851 文字(Note 7 まで)で打ち切られ、MD&A は読めなかった。
 - 結論: メモの数値に「反証」に当たる誤りは見つからなかった。派生数値は 1 か所(S1 の Takeaway の合計)を除き 1% 以内で再現できた。修正・補足が必要な点は 7 件(下記 2 節)。
+- **追補(2026-12-06、中断後の完了作業)**: 検証表は判定表の全 12 ID(T1〜T3、A1・A2、B1・B2、S1・S2、X1〜X3)を網羅しており、未完の行は無かった。主要な訂正の再確認と未解決事項の追加調査の結果を 6 節に追記した。訂正 5・6 は 6 節の結果で一部見直している(各項の【追補】を参照)。
 
 ## 1. 検証表
 
@@ -47,9 +48,11 @@
 5. **X3・B1: Broadcom の 12/4 下落(−7.82%)の原因を「WSJ の OpenAI 収益未達報道」と書くには根拠が足りない。**
    - 株価の動き自体は price_data.md で確認(344.08 → 317.18)。メモの出典 JournalArta は HTTP 403 で開けなかった。開けたページでは、関連見出しとして GuruFocus「Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread」、Motley Fool「Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?」が見えただけで、WSJ の名前と「年率約 $50bn・目標を約 20% 下回る」は確認できなかった。
    - 注意: 検索結果では「OpenAI の年率売上が約 $50bn(それまで報じられていた $68bn を下回る)」は 2026-10-08 の Broadcom 下落(終値 −4.4%)の材料として報じられており、WSJ の OpenAI 目標未達報道は 2026-04-28 の記事でも出てくる。12/4 の記述に別の日の材料が混ざっていないか、最終レポートでは「OpenAI の売上への懸念が広がったと報じられた」程度にとどめるのが安全。確度: 中。
+   - 【追補 2026-12-06】**この訂正は取り下げる(メモの記述が正しかった)。** Unusual Whales(2026-12-04 10:44 ET 付)の本文を開いて確認: 「The slide followed a Wall Street Journal report late Thursday that OpenAI … ended November」「about $50 billion in annualized revenue」「roughly flat from two months earlier and nearly 20% below its internal goal for the quarter」「Broadcom shares fell as much as $312.81 in morning trading and were down $29.01 at $315.07 as of 10:43 a.m. ET」「Broadcom reports fiscal fourth-quarter results on Dec 9」。前日終値 $344.08 は price_data.md と一致。10/8 の下落(同じ $50bn の数字)とは別の、12/3 夜の WSJ 報道である。ただし WSJ の記事そのものは開いておらず二次情報 1 本(検索結果では TIKR も同内容)。確度: 中。 https://unusualwhales.com/news/broadcom-stock-falls-openai-revenue-report-2026-12-04
 
 6. **X3・A1: MATCH Act の「12 月中旬に採決見込み」「JPMorgan は 2028年売上が約 10% 下振れと試算」「オランダ外相の発言」は確認できなかった。**
    - 開けた TradingKey(2026-11-25)には ASML が「moved down by 7.01%」、MATCH Act が液浸 DUV の対中規制を求め「approximately 20% of ASML's forward revenue base」を脅かす、オランダ議員が緊急討議、とあるだけで、採決時期・JPMorgan・外相発言は無い。検索でも JPMorgan の試算は見つからなかった(検索結果には「NDAA の協議は 2026年12月」「S. 4784 は 7/14 にクローチャー否決」との記述があるが本文未確認)。メモも【検】としているが、最終レポートで引用するなら「未確認の報道」と明記するか外すべき。確度: 中。
+   - 【追補 2026-12-06】**一部見直し。** NL Times(2026-11-30)の本文で JPMorgan の試算を確認: 「American bank JPMorgan」「The revenue at Veldhoven-based ASML could fall by roughly 10 percent lower than projected in 2028 if the United States implements the Match Act」「ASML currently depends on China for roughly 20 percent of its revenue」。したがって JPMorgan 試算(2028年売上が予想比 約 10% 減)は二次情報で確認済み(確度 中)。一方、**採決時期は「The Match Act will be discussed in Washington in the coming weeks」とあるだけで「12 月中旬に採決」は確認できない**。オランダ側の発言は「外相が『輸出管理は自国で決める』」ではなく、対外貿易担当相 Sjoerd Sjoerdsma が現行案を「unacceptable in its current form」「this is a joint issue for the EU」と述べた、というのが開けた記事の内容。検索結果(本文未読)では「法案は 4 月提出、上下院の本会議採決はまだ無く、成立には大型法案への組み込みが必要」(Bloomberg を引く記事)。 https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act
 
 7. **X3: SK hynix の 11/14 以降の適時開示がメモに入っていない。**
    - 6-K(2026-11-27): Solidigm が米国に約 ₩60兆の NAND 新工場を検討との報道(Maeil Business Newspaper、10/29)に対し「no matters have been determined as of the date hereof」。
@@ -148,3 +151,37 @@ Python で再計算した(1% 超の差は太字)。
 7. **Broadcom の決算日 12/9**: stockanalysis の「Earnings Date Dec 9, 2026」だけで確認(Broadcom IR は 403)。
 8. **11/14 時点の stockanalysis 表示値(【旧】)**: ページが更新済みで再現できない。PDF の主張値とは整合する(例: 347.01 ÷ 7.83 = 44.32)。
 9. **SKHY の価格**: Yahoo の 1 系統のみ。取引所の公式終値とは照合していない。
+
+(上の 3・4・6・7 は 6 節の追補で一部解消した。)
+
+## 6. 追補(2026-12-06、中断後の完了作業)
+
+検証表の網羅性: メモの判定表の 12 ID すべてに行があり、1〜5 節に未完の箇所は無かった。以下は主要な訂正の再確認と、未解決事項の追加調査の結果。
+
+### 6.1 主要な訂正の再確認(出典を開き直した結果)
+
+| 訂正 | 再確認の方法 | 結果 |
+|---|---|---|
+| 1(ASML の株式投資評価益 €509.7m) | Form 6-K 財務諸表を再読。Income from operations 5,172.8 / Gain (loss) on equity investments 509.7(3Q25 は —)/ Interest and other, net 68.2 / Income before income taxes 5,750.7 / Income tax expense (925.0) / Profit related to equity method investments 134.7 / Net income 4,960.4 | **訂正は正しい**(確度 高)。あわせて加重平均株式数 基本 383.1百万・希薄化後 383.5百万、現金 €8,030.9m、短期投資 €4,704.2m、長期債務 €1,963.0m、1–9月の配当支払 €2,376.8m・自己株式取得 €6,148.4m を確認。 https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm |
+| 2(S1 の合計 ₩32.6兆は「純額」) | SK hynix 四半期報告書(Form 6-K、2026-11-16 提出)の連結損益計算書(3 か月、百万ウォン): Finance income (20,429,273)、Finance expenses 12,170,116、持分法損益 26,767、Other income 18,565、Other expenses 71,261、Profit before income tax 50,708,500、Income tax expense 10,932,907、Profit for the period 39,775,593 | **訂正は正しい。営業外の純損失 ₩32.63兆(=50,708,500−83,333,818=−32,625,318)と法人税 ₩10.93兆は一次資料で確認できた**(確度 高)。金融収益が四半期でマイナス ₩20.43兆になっており(1–9月累計 62,485,891)、上期に計上した評価益の戻しが主因とみられる。「為替 ₩11.63兆・投資資産 ₩22.92兆」という内訳の行は一次資料に無く、二次(Investing.com)のまま。 https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm |
+| 3(SKHY のプレミアム) | Yahoo Finance chart API を再取得: SKHY 11/13 $131.79、12/4 $132.32、USD/KRW 11/13 1,333.78、12/4 1,316.39 | **訂正は正しい**(+44.6% / +39.0% を再現)。価格は二次データ 1 系統のまま(確度 中)。 |
+| 4(424B4: 新株 17,790,000 株) | 424B4 を再読 | **訂正は正しい**(確度 高)。補足: 「711,075,500 common shares outstanding」は**自己株式 1,626,865 株を除いた**株数(「excludes 1,626,865 common shares held by us as treasury shares」)。発行後 728,865,500 株も自己株式控除後で、発行済総数は 730,492,365 株(四半期報告書と一致)。SK square は独禁法上 20% 以上の保有維持が必要との記載あり。 https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm |
+| 5(Broadcom 12/4 下落の原因) | Unusual Whales(2026-12-04)の本文を開いた | **検証側の指摘を取り下げ**。メモの記述(WSJ 報道、年率約 $50bn、目標を約 20% 下回る)は二次情報で確認できた(上の訂正 5 の【追補】)。 |
+| 6(MATCH Act) | NL Times(2026-11-30)の本文を開いた | **一部見直し**。JPMorgan 試算は確認、採決時期とオランダ外相発言は未確認のまま(上の訂正 6 の【追補】)。 |
+| 7(SK hynix の適時開示) | 12/1 の 6-K を再読: 韓国取引所の照会(オハイオ州で 2026年末までに DRAM 工場を着工との報道)に対し「neither pursued nor made any decision to commence construction」 | **訂正は正しい**(確度 高)。11/27 の 6-K は再読していない。 https://www.sec.gov/Archives/edgar/data/2120882/000119312526482781/d150693d6k.htm |
+
+### 6.2 新たに解消できた事項
+
+1. **SK hynix の発行済株式数(5 節の 4 を解消)**: 四半期報告書(6-K、2026-11-16)によると、2026-09-30 の発行済総数は 730,492,365 株、自己株式 19,375,769 株。**2026-11-05 に自己株式 23,693,272 株の消却を完了し、消却後の発行済総数は 706,799,093 株**。この 23,693,272 株は 2026-08-20〜10-21 に市場で取得した分で、取得総額は ₩40,004,339,063,500(平均約 ₩1,688,426/株)。2026-02-09 にも 15,300,000 株を消却。ADR の裏付け新株 17,790,000 株は「2026-07-29 に第三者割当で発行」と記載。stockanalysis の 711.12百万株は 9/30 時点の「発行済 − 自己株式」(730,492,365 − 19,375,769 = 711,116,596)に一致し、11/5 の消却とその後の取得は未反映。メモの「自社株消却とみられる」は、消却があった点は正しいが、711.12百万株の説明としては誤り。12/4 時点の時価総額は発行済ベースで ₩1,253,000 × 706,799,093 = ₩885.6兆。新しい取得枠(14,920,000 株、10/29〜2027-01-28)の進捗は不明で、自己株式控除後の株数は確定できない。
+2. **SK hynix のその他の一次情報(同報告書)**: 最大株主 SK square 146,100,000 株(20.00%、9/30)。3Q 配当 ₩20,000/株(10/28 取締役会決議)。投資計画の開示: 龍仁クラスター第1〜6期 ₩35.2246兆(2026-08-07)、清州 M17 ₩19.1兆(2026-08-07)、P&T7 ₩7.0931兆(2026-07-22)。ADR 調達資金のうち設備資金予定 ₩39.89兆、使用済み ₩6.18兆。1–9月の税引前利益 ₩225.03兆、法人税 ₩50.99兆、純利益 ₩174.04兆。主要顧客別の売上比率はこの範囲では読めなかった。
+3. **コンセンサス EPS の第2データ源**: Nasdaq.com の API を再取得し、3 節の表の値(TSM $17.36/$22.90、ASML $46.34/$62.23、AVGO $10.20/$17.28、SKHY $24.97/$39.15)を再現。アナリスト数は 9 / 7 / 14〜15 / 7 人で、stockanalysis(36〜44 人)より母数が少ない。
+4. **コンセンサス売上(stockanalysis、2026-12-06 取得)**: TSM FY2026E NT$5.59兆 / FY2027E NT$7.71兆、ASML €44.45bn / €57.65bn、AVGO $105.96bn / $174.35bn、SK hynix ₩364.57兆 / ₩584.03兆。
+5. **Broadcom の決算日**: 12/9 は Unusual Whales の記事でも確認(二次 2 本目)。
+6. **Broadcom の自社株買い**: 10-Q の注記に「we repurchased and retired 25 million and 16 million shares for $8,450 million and $2,450 million, respectively」(対象期間は読めた範囲では特定できず)。
+
+### 6.3 なお未解決
+
+1. **Broadcom の顧客集中(販売代理店 1 社 50%、上位 5 エンド顧客 約 55%)**: 一次資料では確認できないまま。10-Q 本文は offset 62,000 で読み直しても株式報酬の注記で終わり、MD&A に届かない。検索 2 回でも 10-Q の該当文は出なかった(検索結果には「FY2026 上期の上位 5 エンド顧客は約 45%」「FY2025 は 1 顧客 32%・上位 5 で約 40%」とする二次サイトがある)。autobound.ai の要約 1 本に依拠。
+2. **Broadcom の AI 受注残**: 3Q の説明会・リリースに金額なし。使えるのは RPO $179.2bn(10-Q)と AI 売上見通し(FY2027 約 $115bn、FY2028 約 $230bn、説明会)。
+3. **SK hynix の営業外損失の内訳と対象資産**: 純額は一次で確認できたが、為替・投資資産の内訳と評価損の対象資産は一次資料で未確認。
+4. **MATCH Act の採決時期**、WSJ の記事そのもの、11/14 時点の stockanalysis 表示値は未確認のまま。
