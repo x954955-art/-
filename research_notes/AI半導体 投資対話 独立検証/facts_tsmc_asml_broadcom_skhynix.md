@@ -7,39 +7,42 @@
 
 ## 出典キー(各事実の末尾の〔 〕に対応。日付は資料日付)
 
-| キー | URL | 日付・区分 |
-|---|---|---|
-| tsm-6k | https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm | 2026-10-15 一次 |
-| tsm-mr | https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf | 2026-10-15 一次 |
-| tsm-tr | https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf | 2026-10-15 一次 |
-| tsm-oct | https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000796/tsm-revenue20261110.htm | 2026-11-10 一次 |
-| tsm-bd | https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm | 2026-11-10 一次 |
-| tsm-4q25 | https://pr.tsmc.com/english/news/3281 | 2026-01-15 一次 |
-| tsm-tt | https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958 | 2026-12-06 二次 |
-| asml-pr | https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm | 2026-10-14 一次 |
-| asml-fs | https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm | 2026-10-14 一次 |
-| asml-ppt | https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm | 2026-10-14 一次 |
-| asml-cn | https://xenospectrum.com/en/asml-china-sales-q3-2026/ | 2026-10-14 二次 |
-| asml-nl | https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act | 2026-11-30 二次 |
-| asml-tk | https://www.tradingkey.com/news/market-movers/262322354-market-movers-asml-20261125 | 2026-11-25 二次 |
-| avgo-8k | https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm | 2026-09-02 一次 |
-| avgo-10q | https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm | 2026-09(提出日は 9/9 か 9/10、未確認)一次 |
-| avgo-r52 | https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/R52.htm | 同上(XBRL。購入コミットメント等は同じ提出の R53・R54)一次 |
-| avgo-call | https://www.webull.com/news/15511095937917952 | 2026-09-02 二次(自動書き起こし) |
-| avgo-ab | https://www.autobound.ai/companies/broadcom/10-q | 取得 2026-12-06 二次 |
-| avgo-uw | https://unusualwhales.com/news/broadcom-stock-falls-openai-revenue-report-2026-12-04 | 2026-12-04 二次 |
-| avgo-edgar | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=8-K&dateb=&owner=include&count=10 | 閲覧 2026-12-06 一次 |
-| skh-nr | https://news.skhynix.com/en/q3-2026-business-results/ | 2026-10-28 一次(監査前) |
-| skh-qr | https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm | 2026-11-16 一次(四半期報告書) |
-| skh-bb | https://www.sec.gov/Archives/edgar/data/2120882/000119312526435019/d165312d6k.htm | 2026-10-28 一次 |
-| skh-424 | https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm | 2026-07-09 付(7/10 提出)一次 |
-| skh-1201 | https://www.sec.gov/Archives/edgar/data/2120882/000119312526482781/d150693d6k.htm | 2026-12-01 一次 |
-| skh-inv | https://www.investing.com/news/company-news/sk-hynix-q3-2026-slides-revenue-tops-100t-80-margin-on-ai-boom-93CH-4977357 | 2026-10-27 二次 |
-| skh-cp | https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share | 2026-09-02 二次 |
-| skh-kh | https://www.koreaherald.com/article/10952285 | 2026-11-27 二次 |
-| sa-tsm / sa-asml / sa-avgo / sa-skh | https://stockanalysis.com/stocks/tsm/ ・ https://stockanalysis.com/stocks/asml/ ・ https://stockanalysis.com/stocks/avgo/ ・ https://stockanalysis.com/quote/krx/000660/ (各 statistics/、forecast/、financials/、financials/balance-sheet/) | 取得 2026-12-06 二次 |
-| nq | https://api.nasdaq.com/api/analyst/TSM/earnings-forecast (ASML、AVGO、SKHY も同形式) | 取得 2026-12-06 二次 |
-| px | price_data.md(Yahoo Finance chart API)と同 API の追加取得 | 取得 2026-12-06 二次 |
+| キー | URL | 日付・区分 | 資料名 |
+|---|---|---|---|
+| tsm-6k | https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm | 2026-10-15 一次 | TSMC 2026年7〜9月期 決算資料(Form 6-K) |
+| tsm-mr | https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf | 2026-10-15 一次 | TSMC 3Q26 Management Report |
+| tsm-tr | https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf | 2026-10-15 一次 | TSMC 3Q26 決算説明会の記録 |
+| tsm-oct | https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000796/tsm-revenue20261110.htm | 2026-11-10 一次 | TSMC 2026年10月の月次売上(Form 6-K) |
+| tsm-bd | https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm | 2026-11-10 一次 | TSMC 取締役会決議(Form 6-K) |
+| tsm-4q25 | https://pr.tsmc.com/english/news/3281 | 2026-01-15 一次 | TSMC 2025年10〜12月期 決算発表 |
+| tsm-tt | https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958 | 2026-12-06 二次 | Taipei Times |
+| asml-pr | https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm | 2026-10-14 一次 | ASML 2026年7〜9月期 決算発表(Form 6-K) |
+| asml-fs | https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm | 2026-10-14 一次 | ASML 2026年7〜9月期 財務諸表(US GAAP、Form 6-K) |
+| asml-ppt | https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm | 2026-10-14 一次 | ASML 2026年7〜9月期 決算説明資料(Form 6-K) |
+| asml-cn | https://xenospectrum.com/en/asml-china-sales-q3-2026/ | 2026-10-14 二次 | XenoSpectrum(ASML の中国向け売上) |
+| asml-nl | https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act | 2026-11-30 二次 | NL Times |
+| asml-tk | https://www.tradingkey.com/news/market-movers/262322354-market-movers-asml-20261125 | 2026-11-25 二次 | TradingKey |
+| avgo-8k | https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm | 2026-09-02 一次 | Broadcom FY2026 第3四半期 決算発表(Form 8-K 添付) |
+| avgo-10q | https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm | 2026-09(提出日は 9/9 か 9/10、未確認)一次 | Broadcom Form 10-Q(2026-08-02 終了四半期) |
+| avgo-r52 | https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/R52.htm | 同上(XBRL。購入コミットメント等は同じ提出の R53・R54)一次 | Broadcom Form 10-Q の注記データ(XBRL R52) |
+| avgo-call | https://www.webull.com/news/15511095937917952 | 2026-09-02 二次(自動書き起こし) | Broadcom 決算説明会の書き起こし(Webull 掲載) |
+| avgo-ab | https://www.autobound.ai/companies/broadcom/10-q | 取得 2026-12-06 二次 | Autobound(Broadcom Form 10-Q の要約) |
+| avgo-uw | https://unusualwhales.com/news/broadcom-stock-falls-openai-revenue-report-2026-12-04 | 2026-12-04 二次 | Unusual Whales |
+| avgo-edgar | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=8-K&dateb=&owner=include&count=10 | 閲覧 2026-12-06 一次 | SEC EDGAR Broadcom の Form 8-K 一覧 |
+| skh-nr | https://news.skhynix.com/en/q3-2026-business-results/ | 2026-10-28 一次(監査前) | SK hynix 2026年7〜9月期 決算発表(Newsroom) |
+| skh-qr | https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm | 2026-11-16 一次(四半期報告書) | SK hynix 四半期報告書(Form 6-K) |
+| skh-bb | https://www.sec.gov/Archives/edgar/data/2120882/000119312526435019/d165312d6k.htm | 2026-10-28 一次 | SK hynix 自己株式取得の決定(Form 6-K) |
+| skh-424 | https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm | 2026-07-09 付(7/10 提出)一次 | SK hynix 目論見書(Form 424B4) |
+| skh-1201 | https://www.sec.gov/Archives/edgar/data/2120882/000119312526482781/d150693d6k.htm | 2026-12-01 一次 | SK hynix 報道への回答の適時開示(Form 6-K) |
+| skh-inv | https://www.investing.com/news/company-news/sk-hynix-q3-2026-slides-revenue-tops-100t-80-margin-on-ai-boom-93CH-4977357 | 2026-10-27 二次 | Investing.com(SK hynix 3Q26 説明資料の要約) |
+| skh-cp | https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share | 2026-09-02 二次 | Counterpoint Research(DRAM・HBM の市場シェア) |
+| skh-kh | https://www.koreaherald.com/article/10952285 | 2026-11-27 二次 | Korea Herald |
+| sa-tsm | https://stockanalysis.com/stocks/tsm/ | 取得 2026-12-06 二次 | stockanalysis.com TSMC(統計・予想・財務の各ページ) |
+| sa-asml | https://stockanalysis.com/stocks/asml/ | 取得 2026-12-06 二次 | stockanalysis.com ASML(統計・予想・財務の各ページ) |
+| sa-avgo | https://stockanalysis.com/stocks/avgo/ | 取得 2026-12-06 二次 | stockanalysis.com Broadcom(統計・予想・財務の各ページ) |
+| sa-skh | https://stockanalysis.com/quote/krx/000660/ | 取得 2026-12-06 二次 | stockanalysis.com SK hynix(統計・予想・財務の各ページ) |
+| nq | https://api.nasdaq.com/api/analyst/TSM/earnings-forecast | 取得 2026-12-06 二次 | Nasdaq アナリスト予想 API(TSM ほか 3 銘柄も同じ形式) |
+| px | price_data.md(Yahoo Finance chart API)と同 API の追加取得 | 取得 2026-12-06 二次 | 株価データ |
 
 ## 1. 最終判定表
 

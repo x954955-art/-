@@ -8,16 +8,16 @@
 - OpenAI に一次情報はない。全項目が報道ベース(WSJ・FT・Bloomberg の原記事は未開封、転電で確認)。
 
 出典キー(本文の [ ] はここを指す。日付は資料日付)
-- [FWP] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm (2026-11-17 付、一次)
-- [PR] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm (2026-11-18 付・11-19 提出、一次)
-- [8K] https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm (2026-11-25 提出、一次)
-- [MEF] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074904/anthropic-sx1mef.htm (2026-11-18、一次)
-- [EDGAR] https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130357&type=&dateb=&owner=include&count=40 (閲覧 2026-12-06、一次)
-- [SBI] https://search.sbisec.co.jp/v2/popwin/info/home/irpress/home_prestory261112_010830.pdf (2026-11-12、一次)
-- [RAK] https://www.rakuten-sec.co.jp/web/info/info20261102-02.html (2026-11-19 更新、一次)
+- [FWP] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm (Anthropic FWP(日本向け目論見書の英訳)、2026-11-17 付、一次)
+- [PR] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm (Anthropic 価格決定 FWP、2026-11-18 付・11-19 提出、一次)
+- [8K] https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm (Anthropic Form 8-K、2026-11-25 提出、一次)
+- [MEF] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074904/anthropic-sx1mef.htm (Anthropic Form S-1MEF(増額登録)、2026-11-18、一次)
+- [EDGAR] https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130357&type=&dateb=&owner=include&count=40 (SEC EDGAR Anthropic の提出書類一覧、閲覧 2026-12-06、一次)
+- [SBI] https://search.sbisec.co.jp/v2/popwin/info/home/irpress/home_prestory261112_010830.pdf (SBI証券 プレスリリース、2026-11-12、一次)
+- [RAK] https://www.rakuten-sec.co.jp/web/info/info20261102-02.html (楽天証券 お知らせ、2026-11-19 更新、一次)
 - [NDX] https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html (Nasdaq 発表、2026-12-03、一次)
-- [SECAPI] https://sec-api.io/insights/anthropic-ant-ipo-83-00-a-share-81-3bn-offering-and-first-trading-days-sec-filing-analysis (2026-11-19、二次、424B4 に基づく分析)
-- [SECAPI0] https://sec-api.io/insights/anthropic-ant-s-1-and-s-1-a-ipo-filings-analysis-q3-2026-revenue-17-0bn-and-895bn-compute-commitments (2026-11-05、二次、S-1/A 第1号ベース)
+- [SECAPI] https://sec-api.io/insights/anthropic-ant-ipo-83-00-a-share-81-3bn-offering-and-first-trading-days-sec-filing-analysis (sec-api.io の 424B4 分析、2026-11-19、二次)
+- [SECAPI0] https://sec-api.io/insights/anthropic-ant-s-1-and-s-1-a-ipo-filings-analysis-q3-2026-revenue-17-0bn-and-895bn-compute-commitments (sec-api.io の S-1/A 第1号の分析、2026-11-05、二次)
 - [UNITE] https://www.unite.ai/anthropic-details-long-term-compute-commitments-in-amended-ipo-filing/ (2026-11-02、二次)
 - [FORT-OWN] https://finance.yahoo.com/technology/ai/articles/amazon-google-own-nearly-30-164417303.html (Fortune、2026-11-19、二次)
 - [FORT] https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/ (2026-11-19、二次)
@@ -26,15 +26,15 @@
 - [CHIP] https://chipdispatch.com/articles/ives-starts-anthropic-at-outperform-120-target-as-revenue-run-rate-hits-81-billi (2026-12-01、二次)
 - [CNBC3] https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html (2026-12-03、二次)
 - [CNBC4] https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html (2026-12-04、二次)
-- [SA] https://stockanalysis.com/stocks/ant/statistics/ ・ https://stockanalysis.com/stocks/ant/forecast/ ・ https://stockanalysis.com/stocks/ant/history/ ・ https://stockanalysis.com/stocks/ant/financials/ (閲覧 2026-12-06、データ元 S&P Global Market Intelligence、二次)
+- [SA] https://stockanalysis.com/stocks/ant/statistics/ ・ https://stockanalysis.com/stocks/ant/forecast/ ・ https://stockanalysis.com/stocks/ant/history/ ・ https://stockanalysis.com/stocks/ant/financials/ (stockanalysis.com Anthropic の各ページ、閲覧 2026-12-06、データ元は S&P Global Market Intelligence、二次)
 - [STW] https://stocktwits.com/news-articles/markets/equity/anthropic-retracts-reported-70-80-ipo-price-range-says-pricing-update-is-coming-listing-expected-next-week/cNGud3sR970 (2026-11-09、二次)
-- [STAR] https://www.thestar.com.my/tech/tech-news/2026/11/11/openai-posts-steep-losses-even-as-quarterly-revenue-rises-to-10-billion-wsj-reports (Reuters 11/10 配信、掲載 2026-11-11、二次)
+- [STAR] https://www.thestar.com.my/tech/tech-news/2026/11/11/openai-posts-steep-losses-even-as-quarterly-revenue-rises-to-10-billion-wsj-reports (The Star(Reuters の転電)、掲載 2026-11-11、Reuters 11/10 配信、二次)
 - [AIW] https://aiweekly.co/alerts/wsj-openai-q3-operating-loss-jumps-to-109b-as-adjusted-margin-narrows-to-109 (2026-11-11、二次)
-- [DEAL] https://dealroom.co/news/172395-openai-raises-15b-at-a-1-25t-valuation-half-its-original-target-as-it-br/ (CNBC 11/12 の転電、2026-11-12、二次)
+- [DEAL] https://dealroom.co/news/172395-openai-raises-15b-at-a-1-25t-valuation-half-its-original-target-as-it-br/ (Dealroom(CNBC の転電)、2026-11-12、二次)
 - [KNOW] https://www.knowflowhub.com/en/content/news/2026-11-14/openai-15-billion-round-1-25-trillion-pre-money-2026-11-13 (2026-11-14、二次)
 - [BGOV] https://news.bgov.com/private-equity/openai-funding-goal-cut-by-10-billion-as-ai-stocks-dip-ft-says (Bloomberg News、2026-10-31 5:09 UTC、二次)
-- [COIN] https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation (FT 12/1 の転電、2026-12-01、二次)
-- [BIGGO] https://finance.biggo.com/news/70f627a7-044f-40cb-a8ed-3c30d301635a (FT 12/1 の転電、2026-12-01、二次)
+- [COIN] https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation (CoinDesk(FT の転電)、2026-12-01、二次)
+- [BIGGO] https://finance.biggo.com/news/70f627a7-044f-40cb-a8ed-3c30d301635a (BigGo Finance(FT の転電)、2026-12-01、二次)
 - [TC4] https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ (2026-12-04、二次)
 - [TC10] https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/ (2026-10-28、二次、出所は Microsoft の四半期報告書)
 
@@ -44,7 +44,7 @@
 
 | ID | PDFの主張(要約) | 最終判定 | 正しい事実(定義つき) | その後の変化(〜12-06) | 出典URL(資料日付) | 一次・二次 | 確度 |
 |---|---|---|---|---|---|---|---|
-| AN1 | Anthropic は 11/19 に「ANT」で上場予定、仮条件 $70–78 | 正確 | 仮条件 $70.00–78.00、825,000,000 株(新株 801,351,354 + 売出 23,648,646)+追加オプション最大 123,750,000 株、Nasdaq Global Select Market「ANT」、同時私募 Class N 約 $26.0B。11/9 に銀行宛メールで出た「$70–80・867M 株」は撤回済みで、正式な仮条件の改定はない。登録株数「935,929,488 株」は引用しない(948,750,000 株が整合的) | 11/18 に仮条件上限超の $83.00 で決定、基本 980,000,000 株に増額。11/19 取引開始、11/20 決済。オプション 147,000,000 株は全量行使 | [FWP] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm (2026-11-17)/ [PR] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm (2026-11-18) | 一次 | 高 |
+| AN1 | Anthropic は 11/19 に「ANT」で上場予定、仮条件 $70–78 | 正確 | 仮条件 $70.00–78.00、825,000,000 株(新株 801,351,354 + 売出 23,648,646)+追加オプション最大 123,750,000 株、Nasdaq Global Select Market「ANT」、同時私募 Class N 約 $26.0B。11/9 に銀行宛メールで出た「$70–80・867M 株」は撤回済みで、正式な仮条件の改定はない。登録株数は 948,750,000 株(825,000,000 株+追加オプション 123,750,000 株)。一部の資料にある「935,929,488 株」はこの内訳と合わないため採用していない | 11/18 に仮条件上限超の $83.00 で決定、基本 980,000,000 株に増額。11/19 取引開始、11/20 決済。オプション 147,000,000 株は全量行使 | [FWP] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm (2026-11-17)/ [PR] https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm (2026-11-18) | 一次 | 高 |
 | AN2 | SBI証券・楽天証券が申込(抽選)を受付 | 正確 | SBI証券 11/11〜11/18 10:59、米ドル決済のみ、抽選、結果 11/19。楽天証券 11/12〜11/19 2:00、円貨・外貨決済、抽選。ほかに みずほ証券(国内主幹事)、三菱UFJモルガン・スタンレー証券。日本向け 38,461,539〜50,000,000 株(US$3.0〜3.5B)、日本では「取扱い」で引受けなし | 公開価格 $83。当選倍率・配分結果の公式公表は見つからない | [SBI] https://search.sbisec.co.jp/v2/popwin/info/home/irpress/home_prestory261112_010830.pdf (2026-11-12)/ [RAK] https://www.rakuten-sec.co.jp/web/info/info20261102-02.html (2026-11-19 更新)/ [FWP] | 一次 | 高 |
 | AN3 | 想定時価総額 最大約 $1.4 兆、年換算売上 約 $81B(2026年10月)、PSR 約 17 倍 | 概ね正確 | Run-Rate Revenue 約 $81B(2026-10-31 時点、営業指標で GAAP 売上ではない)は目論見書の数字。$1.4 兆は $78 × 完全希薄化株数(当方推計 約 17.58B 株 = $1,371B)で、発行済ベースなら 約 $1,019B・12.6 倍。17 倍(16.9 倍)は「完全希薄化 ÷ ランレート」で、直近12か月 GAAP 売上 $35.3B に対しては 約 39 倍。完全希薄化株数は会社公表値ではなく推計 | $83: 発行済 $1,109B / 完全希薄化 約 $1,482B。12/4 終値 $126.00: 発行済 $1,684B / 完全希薄化 約 $2,250B、ランレート $81B の 20.8 倍 / 27.8 倍 | [FWP](2026-11-17)/ [SECAPI] https://sec-api.io/insights/anthropic-ant-ipo-83-00-a-share-81-3bn-offering-and-first-trading-days-sec-filing-analysis (2026-11-19) | 一次+二次(株数)+当方計算 | 中(ランレートは高) |
 | AN4 | 2026年1–9月 売上 $33.2B・営業損失 約 $1.3B、前年同期売上 約 $2.5B、直近四半期売上 約 $17.0B | 正確 | すべて GAAP。9M 2026 売上 $33,242M、営業損失 $1,260M、9M 2025 売上 $2,545M、Q3 2026 売上 $17.0B(営業損失 $567M)。純損失 9M 2026 $104,039M(うち転換社債等の公正価値変動 $94,324M)、営業CF +$6,569M | 上場後の決算開示なし(10-Q・決算 8-K なし)。初回決算は 2027 年 2 月下旬〜3 月上旬の見込み(TipRanks) | [FWP](2026-11-17)/ [EDGAR](閲覧 2026-12-06) | 一次 | 高 |
@@ -175,7 +175,7 @@ OpenAI と価値の帰属
 - Microsoft は 2026 年 7–9 月期に OpenAI から $10B の収益(通期 $24.1B)、債権 $7.2B、持分 24%。レベニューシェアは 2030 年まで(上限付き)。[TC10]
 - 計算資源コミットメント: The Information 約 $665B、FT 約 $856B、名目 $1.4 兆超、Oracle 5 年 $300B はいずれも【検索のみ】で相互に不一致。
 - 12/4 の市場反応(OpenAI 売上横ばい報道): CoreWeave −12.23%、Nebius −11.49%、ARM −10.15%、AMD −8.01%、Broadcom −7.82%、NVIDIA −7.81%、Nasdaq −2.37%、Anthropic +4.1%。[CNBC4]
-- 両社のランレートは定義が違い(クラウド経由売上の扱い)、倍率の単純比較はできない。[CNBC4]
+- 両社のランレートは定義が違うと報じられており(クラウド経由売上の扱い。根拠は上記 Reuters の転電 2026-10-08 のみで、本文は未確認)、倍率の単純比較はできない。
 
 日付の決まっている今後の予定
 - 2026-12-11 引け後: Nasdaq-100 年次入替え結果。12-21: ANT 採用発効。[NDX]

@@ -10,28 +10,28 @@
 
 | キー | 資料(日付) | URL | 種別 |
 |---|---|---|---|
-| P1 | Q2 FY27 決算リリース(2026-08-26) | https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027 | 一次 |
-| P2 | Q1 FY27 決算リリース(2026-05-20) | https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027 | 一次 |
-| P3★ | Q3 FY27 決算リリース、8-K Ex.99.1(2026-11-17) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm | 一次 |
-| P4★ | Q3 FY27 CFO commentary、Ex.99.2(2026-11-17) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm | 一次 |
-| P5★ | Supplemental Financial Information、Ex.99.3(2026-11-17) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm | 一次 |
-| P6★ | Form 10-Q Q2 FY27(2026-08-26 提出) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm | 一次 |
-| G1 | 取締役会声明(2026-11-08) | https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx | 一次 |
-| G2 | 8-K(Date of Report 2026-11-11、受理 11-12) | https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm | 一次 |
-| G3 | 同 Ex.99.1「NVIDIA Announces CEO Transition」(2026-11-12) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm | 一次 |
-| G4 | 8-K(Date of Report 2026-11-22、受理 11-23) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm | 一次 |
-| G5 | 同 Ex.99.1 復職リリース(2026-11-23) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm | 一次 |
-| G6 | Form NT 10-Q(12b-25、2026-12-04) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm | 一次 |
-| G7★ | 同 EDGAR 提出インデックス(2026-12-04) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm | 一次 |
-| G8 | EDGAR 提出一覧(2026-12-06 取得) | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=&dateb=&owner=exclude&count=40 | 一次 |
-| M1★ | stockanalysis statistics(2026-12-06 取得、S&P Global 系) | https://stockanalysis.com/stocks/nvda/statistics/ | 二次 |
-| M2★ | stockanalysis forecast(2026-12-04 更新) | https://stockanalysis.com/stocks/nvda/forecast/ | 二次 |
-| M3★ | stockanalysis 財務諸表(2026-11-17 更新) | https://stockanalysis.com/stocks/nvda/financials/ (/income-statement/、/balance-sheet/、/cash-flow-statement/) | 二次 |
-| M4★ | stockanalysis 配当履歴(2026-12-02 更新) | https://stockanalysis.com/stocks/nvda/dividend/ | 二次 |
-| M5 | Yahoo Finance アナリスト予想(2026-12-06 取得) | https://finance.yahoo.com/quote/NVDA/analysis/ | 二次 |
-| R1 | CNBC 決算記事(2026-11-17、11-18 更新) | https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html | 二次 |
-| R2 | CNBC 7週連続安(2026-11-20) | https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html | 二次 |
-| R3 | CNBC 投資 $99B(2026-09-04) | https://www.cnbc.com/2026/09/04/nvidia-ai-investments-99-billion.html | 二次 |
+| P1 | NVIDIA Q2 FY27 決算リリース(2026-08-26) | https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027 | 一次 |
+| P2 | NVIDIA Q1 FY27 決算リリース(2026-05-20) | https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027 | 一次 |
+| P3★ | NVIDIA Q3 FY27 決算リリース、8-K Ex.99.1(2026-11-17) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm | 一次 |
+| P4★ | NVIDIA Q3 FY27 CFO commentary、Ex.99.2(2026-11-17) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm | 一次 |
+| P5★ | NVIDIA Supplemental Financial Information、Ex.99.3(2026-11-17) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm | 一次 |
+| P6★ | NVIDIA Form 10-Q Q2 FY27(2026-08-26 提出) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm | 一次 |
+| G1 | NVIDIA 取締役会声明(2026-11-08) | https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx | 一次 |
+| G2 | NVIDIA Form 8-K(Date of Report 2026-11-11、受理 11-12) | https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm | 一次 |
+| G3 | NVIDIA Form 8-K Ex.99.1「NVIDIA Announces CEO Transition」(2026-11-12) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm | 一次 |
+| G4 | NVIDIA Form 8-K(Date of Report 2026-11-22、受理 11-23) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm | 一次 |
+| G5 | NVIDIA Form 8-K Ex.99.1 復職リリース(2026-11-23) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm | 一次 |
+| G6 | NVIDIA Form NT 10-Q(12b-25、2026-12-04) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm | 一次 |
+| G7★ | NVIDIA Form NT 10-Q の EDGAR 提出インデックス(2026-12-04) | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm | 一次 |
+| G8 | SEC EDGAR NVIDIA の提出書類一覧(2026-12-06 取得) | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=&dateb=&owner=exclude&count=40 | 一次 |
+| M1★ | stockanalysis.com NVIDIA statistics(2026-12-06 取得、S&P Global 系) | https://stockanalysis.com/stocks/nvda/statistics/ | 二次 |
+| M2★ | stockanalysis.com NVIDIA forecast(2026-12-04 更新) | https://stockanalysis.com/stocks/nvda/forecast/ | 二次 |
+| M3★ | stockanalysis.com NVIDIA 財務諸表(2026-11-17 更新) | https://stockanalysis.com/stocks/nvda/financials/ (/income-statement/、/balance-sheet/、/cash-flow-statement/) | 二次 |
+| M4★ | stockanalysis.com NVIDIA 配当履歴(2026-12-02 更新) | https://stockanalysis.com/stocks/nvda/dividend/ | 二次 |
+| M5 | Yahoo Finance NVIDIA アナリスト予想(2026-12-06 取得) | https://finance.yahoo.com/quote/NVDA/analysis/ | 二次 |
+| R1 | CNBC NVIDIA 決算記事(2026-11-17、11-18 更新) | https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html | 二次 |
+| R2 | CNBC NVIDIA 7週連続安(2026-11-20) | https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html | 二次 |
+| R3 | CNBC NVIDIA の投資 $99B(2026-09-04) | https://www.cnbc.com/2026/09/04/nvidia-ai-investments-99-billion.html | 二次 |
 | R4 | CBS News 調査報道(2026-11-09 更新) | https://www.cbsnews.com/news/nvidia-jensen-huang-investigation-china-intelligence/ | 二次 |
 | R5 | CBS News 時系列(2026-11-23 更新) | https://www.cbsnews.com/news/jensen-huang-nvidia-resignation-scandal-timeline/ | 二次 |
 | R6 | Singju Post 電話会議書き起こし(Q3 FY27、第三者作成) | https://singjupost.com/nvidia-q3-fy27-earnings-call-transcript/ | 二次 |
@@ -40,7 +40,7 @@
 | R9★ | Stocks Down Under(2026-12-04、14:37 ET 時点の記述) | https://stocksdownunder.com/nvidia-stock-falling-today-sec-filing-delay/ | 二次 |
 | R10 | Yahoo Finance / GuruFocus(2026-12-03) | https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-falling-today-153254413.html | 二次 |
 | R11 | Yahoo Finance(2026-11-05) | https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-9-midterm-data-180809681.html | 二次 |
-| T1 | NVLink Fusion 発表リリース(2025-05-18) | https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem | 一次 |
+| T1 | NVIDIA NVLink Fusion 発表リリース(2025-05-18) | https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem | 一次 |
 | T2 | NVIDIA Developer Blog(2025-05-18、「Dec. 8」更新) | https://developer.nvidia.com/blog/integrating-semi-custom-compute-into-rack-scale-architecture-with-nvidia-nvlink-fusion | 一次 |
 | T3 | Tom's Hardware Marvell 出資(2026-04-02) | https://www.tomshardware.com/tech-industry/nvidia-invests-2-billion-in-marvell-whose-biggest-clients-are-trying-to-replace-nvidia-chips | 二次 |
 | T4 | triton-lang/triton README(2026-12-06 閲覧) | https://github.com/triton-lang/triton | 一次 |
