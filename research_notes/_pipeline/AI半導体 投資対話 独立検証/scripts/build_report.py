@@ -51,6 +51,7 @@ PLACEHOLDERS = OrderedDict([
     ("{{TABLE_RESULTS}}", ("table-results", "## 4.")),
     ("{{TABLE_COMPARISON}}", ("table-comparison", "## 5.")),
     ("{{TABLE_REQUIRED}}", ("table-required", "## 6.")),
+    ("{{TABLE_SENSITIVITY}}", ("table-sensitivity", "## 9.")),
 ])
 INTERNAL_NAMES = re.compile(
     r"(facts_[a-z_]+\.md|verification_[a-z_]+\.md|analysis_[a-z_]+\.md|scenario_model\.md|price_data\.md|consistency_audit\.md|research_notes)"

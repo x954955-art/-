@@ -49,10 +49,13 @@ def load_prices(path):
             if len(parts) < 9 or parts[0] in ("Ticker", "---"):
                 continue
             try:
-                c1113 = float(parts[5].replace(",", ""))
                 c1204 = float(parts[8].replace(",", ""))
             except ValueError:
                 continue
+            try:
+                c1113 = float(parts[5].replace(",", ""))
+            except ValueError:
+                c1113 = None  # not yet listed on 11/13 (e.g. ANT)
             out[parts[0]] = (parts[2], c1113, c1204)
     return out
 
@@ -112,6 +115,48 @@ def scenario_calc(co, sc):
     for T in (5, 10):
         res[T]["cagr"] = cagr(res[T]["tv"], p0, T)
     return res
+
+
+LARGE9 = ["NVDA", "AVGO", "TSM", "ASML", "000660.KS", "GOOGL", "AMZN", "VRT", "ETN"]
+
+
+def expected_cagr(co, mult_scale=1.0, shift=0.0, retain=None):
+    """Expected-value annual return for T=5 and T=10 with one assumption changed.
+
+    mult_scale: factor applied to every terminal multiple (and directly specified market cap).
+    shift: percentage points of probability moved from bear to bull (positive) or bull to bear (negative).
+    retain: share of earnings not paid as dividends that is added to the terminal value
+            (EPS method only; returns None for the revenue method).
+    """
+    if retain is not None and co["method"] != "eps":
+        return None
+    by = {s["name"]: dict(s) for s in co["scenarios"]}
+    if mult_scale != 1.0:
+        for sc in by.values():
+            for k in ("mult5", "mult10", "termMcap5M", "termMcap10M"):
+                if sc.get(k) is not None:
+                    sc[k] = sc[k] * mult_scale
+    if shift > 0:
+        d = min(shift, by["bear"]["prob"])
+        by["bear"]["prob"] -= d
+        by["bull"]["prob"] += d
+    elif shift < 0:
+        d = min(-shift, by["bull"]["prob"])
+        by["bull"]["prob"] -= d
+        by["bear"]["prob"] += d
+    out = {}
+    for T in (5, 10):
+        tv = 0.0
+        for sc in by.values():
+            r = scenario_calc(co, sc)[T]
+            v = r["tv"]
+            if retain:
+                g1, g2 = sc["g1"] / 100.0, sc["g2"] / 100.0
+                cum = sum(grow(co["startValue"], g1, g2, t) for t in range(1, T + 1))
+                v += retain * max(cum - r["div"], 0.0)
+            tv += sc["prob"] / 100.0 * v
+        out[T] = cagr(tv, co["price0"], T)
+    return out
 
 
 def validate(data, prices):
@@ -329,6 +374,57 @@ def main():
         A("|---|---|---|---:|---:|---|")
         for c in data["changeLog"]:
             A(f"| {c.get('ticker', '')} | {c.get('scenario', '')} | {c.get('field', '')} | {c.get('from', '')} | {c.get('to', '')} | {c.get('reason', '')} |")
+        A("")
+
+    # 9. sensitivity
+    A("## 9. 感度分析(仮定を1つずつ変えたときの期待年率)")
+    A("")
+    A("期待年率は、終期の倍率、シナリオの確率、利益の使い道の置き方で変わる。下の表は、仮定を1つだけ機械的に動かして計算し直した期待値ベースの年率である。動かす幅は目安であり、どれが正しいかを示すものではない。")
+    A("")
+    A("- **倍率**: 全シナリオの5年後・10年後の倍率(PER・PSR。時価総額を直接指定したシナリオはその額)を一律に20%下げる、10%下げる、10%上げる、20%上げる。")
+    A("- **確率**: 「悲観寄り」は強気の確率を10ポイント減らして弱気に足す。「楽観寄り」は弱気の確率を10ポイント減らして強気に足す。")
+    A("- **留保利益**: EPS方式は、配当に回らない利益を株価(EPS×PER)の外では数えていない。その50%または100%が現金として残り、期末の株主価値に上乗せされると仮定する。自社株買いは成長率に含めてあるので、100%は二重計上を含む上限である。売上方式の銘柄は対象外(—)。")
+    A("")
+    cols = (
+        ("現行", {}),
+        ("倍率−20%", {"mult_scale": 0.8}),
+        ("倍率−10%", {"mult_scale": 0.9}),
+        ("倍率+10%", {"mult_scale": 1.1}),
+        ("倍率+20%", {"mult_scale": 1.2}),
+        ("確率を悲観寄り", {"shift": -10.0}),
+        ("確率を楽観寄り", {"shift": 10.0}),
+        ("留保利益50%", {"retain": 0.5}),
+        ("留保利益100%", {"retain": 1.0}),
+    )
+    sens = {co["ticker"]: [expected_cagr(co, **kw) for _, kw in cols] for co, _, _ in ranked}
+    large = [t for t in LARGE9 if t in sens]
+    large_names = "、".join(co["name"] for co in data["companies"] if co["ticker"] in large)
+    for T in (5, 10):
+        A(f"### {T}年の期待年率")
+        A("")
+        A("| 銘柄 | " + " | ".join(c for c, _ in cols) + " |")
+        A("|---|" + "---:|" * len(cols))
+        for co, _, _ in ranked:
+            vals = sens[co["ticker"]]
+            A(f"| {co['name']} | " + " | ".join(fpct(v[T]) if v else "—" for v in vals) + " |")
+        if large:
+            means = []
+            for j in range(len(cols)):
+                xs = [sens[t][j][T] for t in large if sens[t][j]]
+                means.append(fpct(sum(xs) / len(xs)) if xs else "—")
+            A(f"| **大型{len(large)}銘柄の単純平均** | " + " | ".join(f"**{m}**" for m in means) + " |")
+        counts = []
+        for j in range(len(cols)):
+            n = 0
+            for t, vals in sens.items():
+                v = vals[j] if vals[j] else vals[0]
+                if v[T] > rf:
+                    n += 1
+            counts.append(f"{n}/{len(sens)}")
+        A(f"| **年率{rf * 100:.1f}%を上回る銘柄数** | " + " | ".join(counts) + " |")
+        A("")
+    if large:
+        A(f"注: 銘柄の並びは「期待リターンの比較」の表(5年の期待年率が高い順)と同じ。大型{len(large)}銘柄 = {large_names}。「上回る銘柄数」の留保利益の列では、対象外の銘柄は現行の値で数えた。")
         A("")
 
     with open(OUT_MD, "w", encoding="utf-8") as fh:
