@@ -47,7 +47,7 @@
 | Anthropic の持株比率の分母 | 14.6%・13.4% は行使前 13.22B 株ベース、時価総額は行使後 13.37B 株 | 比率は「最終目論見書ベース(Fortune)」と明記し、行使後ベースの 14.5%・13.3% を括弧書き |
 | ロックアップ株数 | 「2/2 までに 13.12 億株」(4 回)と「累計 約 1.63B 株」(11/19 を含む 5 回) | 「12/15〜2/2 の 4 回で最大 13.12 億株(11/19 の最大 3.15 億株を含めると 16.27 億株)」 |
 | Anthropic の計算資源契約 | 総額 $900.9B(11/17 付 FWP)と $895.4B(11/2 の S-1/A)。Amazon は「10 年で $100B 超」(発表)と「最低 $110.0B」(目論見書、二次) | 総額は $900.9B(2026-09-30 時点、FWP)。相手先別は「目論見書ベースの二次情報」と注記。リースは項目 1 のとおり |
-| OpenAI の $1.25 兆 | PDF は「EV」。実際は進行中ラウンドの評価額(pre/post は未確定) | 「資金調達ラウンドの評価額 $1.25 兆(未クローズ)」。年換算売上はクラウド提携先経由を含めない定義で、Anthropic のランレートと単純比較しない |
+| OpenAI の $1.25 兆 | PDF は「EV」。実際は進行中ラウンドの評価額(pre/post は未確定) | 「資金調達ラウンドの評価額 $1.25 兆(未クローズ)」。年換算売上はクラウド提携先経由を含めない定義と報じられており(Reuters 転電 2026-10-08、本文未確認)、Anthropic のランレートと単純比較しない |
 | 設備投資の合計 | 4 社 $720〜740B(現金ベース、リース込みなど定義不統一)と TrendForce の上位 9 社(2027 年 約 $1.46 兆) | 対象社数と定義を必ず書く。4 社合計と 9 社合計を並べない |
 | ASIC 比率 | TrendForce は AI サーバー出荷台数に占める比率(2026 年 27.8% → 約 27%)、JPMorgan はアクセラレータ個数(約 41%、検索要約のみ)。伸び率も 2026 年(+44.6%、Tom's Hardware)と 2027 年(北米 4 大 CSP +85%、TrendForce)で年が違う | 基準(台数・個数・金額)と対象年を併記。金額基準は未確認と書く |
 | 指数名 | 「Nasdaq」が総合(12/04 −2.37%)と Nasdaq-100(−2.59%)の両方を指しうる | 「Nasdaq 総合」「Nasdaq-100」と書き分ける |
@@ -83,7 +83,7 @@
 | 23 | 両社の会計上の評価損益 | Amazon: 1〜9 月の評価増 $62.8B + 振替益 $4.5B、9/30 簿価 $238.7B(社債の公正価値 $146.2B + 優先株 $92.5B)。Alphabet: Q3 株式評価損 −$8,664M、1〜9 月その他損益 +$127.5B | 2026-09-30 | https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm / https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf |
 | 24 | 計算資源の GW | Amazon: 最大 5GW、10 年で $100B 超、2026 年末までに 1GW 弱。Google/Broadcom: 2027 年から Broadcom 経由 約 3.5GW(「2027 年に追加 5GW」との関係は未解決) | 2026-04-20 / 04-06 | https://www.anthropic.com/news/anthropic-amazon-compute / https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm |
 | 25 | Anthropic の売上指標 | Run-Rate Revenue 約 $81B(営業指標)。GAAP 売上 9M 2026 $33,242M、Q3 約 $17.0B、直近 12 か月 $35,282M | 2026-10-31 / 09-30 | https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm |
-| 26 | OpenAI 年換算売上 | 約 $50B(9 月末、11 月末とも。クラウド提携先経由を含めない定義)。報道ベース | 2026-09 末 / 11 末 | https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html |
+| 26 | OpenAI 年換算売上 | 約 $50B(9 月末、11 月末とも)。報道ベース。クラウド提携先経由を含めない定義という点は Reuters 転電(2026-10-08、本文未確認)だけが根拠で、右の CNBC 記事には記載がない | 2026-09 末 / 11 末 | https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html |
 | 27 | OpenAI の資金調達 | 目標を約 $20B・評価額 $1.25 兆に引下げ(10/31 報道)、11/12 に $15B 調達・未クローズ、12/01 に未クローズ・期限延長・IPO 2027 年上期と報道。$1.25 兆は EV ではない | 2026-10-31 / 12-01 | https://news.bgov.com/private-equity/openai-funding-goal-cut-by-10-billion-as-ai-stocks-dip-ft-says / https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation |
 | 28 | OpenAI Q3 損益 | 売上 約 $10B、営業損失 $10.9B(WSJ 11/10)。株式報酬込み 約 $13.5B(FT 12/1)。未監査 | 2026 年 7〜9 月 | https://www.thestar.com.my/tech/tech-news/2026/11/11/openai-posts-steep-losses-even-as-quarterly-revenue-rises-to-10-billion-wsj-reports |
 | 29 | 12/03 WSJ 報道の表現 | 「社内 Q4 売上目標の達成に苦戦、約 20% 下回る」。Q4 は未了で「未達」と書かない。報道は 12/3 夜、値動きは 12/4 | 2026-12-03 / 04 | https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html |
@@ -166,3 +166,11 @@ facts_camt_acmr_aehr_soph.md: 編集なし。
 - CAMT の 11/4 −9.7%、ANT の 11/30 +15.9% の原因は未確認。
 - NVDA の期末発行済株式数(24.1B と 24.15B、差 0.2%)は nvidia シート内で未解決のまま。
 - git の作業ツリーには verification_tsmc_asml_broadcom_skhynix.md の変更(+37 行)が表示されるが、本監査の開始前(08:53)の更新で、本監査では編集していない。
+
+## 追補(2026-12-06、最終査読での修正)
+
+- 判定基準の統一: G1(Alphabet)と Z1(Amazon)の判定を「正確」から「概ね正確(定義・提供元に依存)」に改めた。終値とデータサイト表示の予想 PER という同じ種類の主張が、N5・T3・A2・B2・S2 では「概ね正確」とされていたため。集計は 正確 23 件、概ね正確 16 件、一部誤り 4 件(合計は変わらず 43 件)。
+- OpenAI の年換算売上の定義: 「クラウド提携先経由の売上を含めない」という点は CNBC(2026-12-04)の記事には書かれておらず、根拠は FT の報道を伝える Reuters 転電(US News 掲載、2026-10-08)の検索結果だけである(本文は HTTP 503 で未確認)。該当箇所の出所を改めた。
+- トークン単価: Fortune(2026-09-09)の記事本文を確認し、指数は 3 月のピーク $1.15 から 68 セントへ約 41% 下落、8/1 以降 OpenAI は 38% 下落して 48 セント、Anthropic は 22% 下落して 90 セント、に改めた(以前の「ピーク比 −48%」は検索要約の読み違い)。
+- NVIDIA への司法省の召喚状: 確認できたのは Yahoo Finance の見出しだけ(本文未読)。NVIDIA のファクトシートの「NBC 12/1」は出所を特定できず削除した。
+

@@ -28,7 +28,7 @@
 指標: ランレート(直近 28 日の従量収入×13+月額契約×12)、四半期成長率、計算資源費比率、単価、株数、約束の条件変更。
 
 ### OpenAI(非公開。すべて未監査の報道)
-【事実・報道】7〜9月期は売上 約 $10B、営業損失 $10.9B(株式報酬込み 約 $13.5B)。年換算売上は 9 月末・11 月末とも約 $50B(クラウド提携先経由を含まない定義)。手元資金 $130B 超、広告の年換算 $3B、週間利用者 12 億人のうち有料 約 1 億人。Microsoft は持分 24% で、7〜9月期に OpenAI から $10B の収益を計上。https://www.thestar.com.my/tech/tech-news/2026/11/11/openai-posts-steep-losses-even-as-quarterly-revenue-rises-to-10-billion-wsj-reports (2026-11-11)、https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html (2026-12-04)、https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ (2026-12-04)、https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/ (2026-10-28)
+【事実・報道】7〜9月期は売上 約 $10B、営業損失 $10.9B(株式報酬込み 約 $13.5B)。年換算売上は 9 月末・11 月末とも約 $50B(クラウド提携先経由を含まない定義と報じられているが、根拠は Reuters 転電 2026-10-08 の検索結果のみで本文未確認)。手元資金 $130B 超、広告の年換算 $3B、週間利用者 12 億人のうち有料 約 1 億人。Microsoft は持分 24% で、7〜9月期に OpenAI から $10B の収益を計上。https://www.thestar.com.my/tech/tech-news/2026/11/11/openai-posts-steep-losses-even-as-quarterly-revenue-rises-to-10-billion-wsj-reports (2026-11-11)、https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html (2026-12-04)、https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ (2026-12-04)、https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/ (2026-10-28)
 【判断】堀は消費者の利用習慣と知名度で、これは Anthropic にない強みである。5 年は中程度、10 年は不明。損失が売上を上回り、収益分配と計算資源の約束が重い。統治、株数、希薄化は報道からは分からない。横ばいは 2 か月の観測で、構造的な失速と断定する材料はない。指標: 年換算売上、有料比率、広告、資金調達の完了、約束の再交渉。
 
 ### Vertiv(VRT、$191.54)

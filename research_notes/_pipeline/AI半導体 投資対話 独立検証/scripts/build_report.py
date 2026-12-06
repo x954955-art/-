@@ -255,10 +255,73 @@ def parse_keytable(body):
     return keys
 
 
+KEY_LABELS = {}
+KIND_WORDS = ("一次", "二次", "三次")
+DATE_RE = re.compile(r"\d{4}-\d{2}(?:-\d{2})?")
+
+
+def _domain_name(url, key):
+    dom = re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
+    if dom.endswith("sec.gov"):
+        return f"SEC提出書類 {key}"
+    return dom
+
+
+def parse_keylabels(body):
+    """Readable link text for each source key: document name and date instead of the key itself."""
+    labels = {}
+    for line in (body or "").splitlines():
+        t = line.strip()
+        if t.startswith("|"):
+            cells = split_row(t)
+            if len(cells) < 2 or re.fullmatch(r":?-{3,}:?", cells[0]) or cells[0] in ("略号", "キー", "記号", "出典キー"):
+                continue
+            keycell, others = cells[0], cells[1:]
+        else:
+            m = re.match(r"^[-*]\s*\[([^\]]+)\]\s*(.*)$", t)
+            if not m:
+                continue
+            keycell, others = m.group(1), [m.group(2)]
+        names = [k.strip().strip("[]★*` ") for k in re.split(r"\s*/\s*|\s*、\s*|\s*,\s*", keycell) if k.strip()]
+        names = [k for k in names if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9\-]{0,14}", k)]
+        urls = [clean_url(m.group(0)) for c in others for m in URL_RE.finditer(c)]
+        if not names or not urls:
+            continue
+        texts = []
+        for c in others:
+            txt = URL_RE.sub("", c).replace("★", "").strip(" ;;")
+            txt = re.sub(r"^[((]\s*|\s*[))]$", "", txt).strip() if not t.startswith("|") else txt
+            if txt:
+                texts.append(txt)
+        desc, date = "", ""
+        for txt in texts:
+            parts = [x.strip() for x in re.split(r"[、,]", txt) if x.strip()] if not t.startswith("|") else [txt]
+            for part in parts:
+                bare = re.sub(r"(付|提出|取得|閲覧|期)$", "", DATE_RE.sub("", part)).strip(" ・()()")
+                is_kind = any(part.startswith(k) for k in KIND_WORDS) or bare in KIND_WORDS or bare.startswith("一次") or bare.startswith("二次")
+                dm = DATE_RE.search(part)
+                if dm and not date:
+                    date = dm.group(0)
+                dateish = re.fullmatch(r"[\d\-/・\s付提出取得閲覧期年月日更新時点]*", bare) is not None
+                if not desc and bare and not is_kind and not dateish and len(bare) >= 2 and not bare.startswith("出所"):
+                    desc = part
+        for i, k in enumerate(names):
+            u = urls[i] if len(names) == len(urls) and len(names) > 1 else urls[0]
+            d = desc or _domain_name(u, k)
+            d = re.split(r"[。]", d)[0].strip()
+            if len(d) > 70:
+                d = d[:68] + "…"
+            if date and date not in d:
+                d = f"{d}({date})"
+            labels[k] = d.replace("[", "(").replace("]", ")").replace("|", "/")
+    return labels
+
+
 def key_link(key, urls):
+    label = KEY_LABELS.get(key) or key
     if len(urls) == 1:
-        return f"[{key}]({urls[0]})"
-    return key + "(" + "・".join(f"[{n}]({u})" for n, u in enumerate(urls, 1)) + ")"
+        return f"[{label}]({urls[0]})"
+    return label + "(" + "・".join(f"[{n}]({u})" for n, u in enumerate(urls, 1)) + ")"
 
 
 def resolve_keys(cell, keys, bare=False):
@@ -281,9 +344,24 @@ def resolve_keys(cell, keys, bare=False):
             return m.group(0)
         p = re.sub(r"\[([A-Za-z0-9][A-Za-z0-9\-★、,・/ ]{0,40})\](?!\(https?://)", br, p)
         p = re.sub(r"〔([A-Za-z0-9][A-Za-z0-9\-★、,・/ ]{0,40})〕", br, p)
-        if bare:
-            for k in sorted(keys, key=len, reverse=True):
-                p = re.sub(r"(?<![A-Za-z0-9\-/\[\(\]])" + re.escape(k) + r"★?(?![A-Za-z0-9\-\]]|\]\()", lambda m, k=k: key_link(k, keys[k]), p)
+        def paren(m):
+            toks = [k.strip().strip("★") for k in re.split(r"[、,・/ ]+", m.group(2)) if k.strip()]
+            if toks and any(k in keys for k in toks) and all(k in keys or k in KIND_WORDS for k in toks):
+                return m.group(1) + "、".join(key_link(k, keys[k]) if k in keys else k for k in toks) + m.group(3)
+            return m.group(0)
+        segs = re.split(r"(\[[^\]\n]+\]\(https?://[^)\s]+\))", p)
+        for j2 in range(0, len(segs), 2):
+            q = re.sub(r"([((])([A-Za-z0-9][A-Za-z0-9\-★、,・/ 一二三次]{0,60})([))])", paren, segs[j2])
+            if bare:
+                sub = re.split(r"(\[[^\]\n]+\]\(https?://[^)\s]+\))", q)
+                for j3 in range(0, len(sub), 2):
+                    # one pass over all keys so that text inserted for one key is not scanned again
+                    alt = "|".join(re.escape(k) for k in sorted(keys, key=len, reverse=True))
+                    if alt:
+                        sub[j3] = re.sub(r"(?<![A-Za-z0-9\-/\[\(\]])(" + alt + r")★?(?![A-Za-z0-9\-\]]|\]\()", lambda m: key_link(m.group(1), keys[m.group(1)]), sub[j3])
+                q = "".join(sub)
+            segs[j2] = q
+        p = "".join(segs)
         out.append(p)
     return "".join(out)
 
@@ -294,6 +372,9 @@ POINTER_SUBS = [
     (re.compile(r"^第\s*[0-9０-９]\s*節(の表)?[。.]\s*"), ""),
     (re.compile(r"[((]\s*上記\s*[))]"), ""),
     (re.compile(r"\[PX\]"), "(株価データ)"),
+    (re.compile(r"[((]PX[))]"), "(株価データ)"),
+    (re.compile(r"(?<![A-Za-z0-9\-])PX(?![A-Za-z0-9\-])"), "株価データ(Yahoo Finance の終値、2026-12-06 取得)"),
+    (re.compile(r"(?<![A-Za-z0-9\-])px を使う計算"), "株価データを使う計算"),
     (re.compile(r"`?facts_nvidia\.md`?"), "NVIDIA の項"),
     (re.compile(r"`?facts_anthropic_openai\.md`?"), "Anthropic・OpenAI の項"),
     (re.compile(r"`?facts_market_timeline\.md`?"), "市場全体の項"),
@@ -305,7 +386,7 @@ POINTER_SUBS = [
     (re.compile(r"〔検〕"), "(検索結果の要約のみで本文未確認)"),
     (re.compile(r"【検索のみ】"), "(検索結果の要約のみで本文未確認)"),
     (re.compile(r"★"), ""),
-    (re.compile(r"\[[A-Z]{1,3}[0-9]{1,2}\s*((検索結果の要約のみで本文未確認))\]"), r"\1"),
+    (re.compile(r"\[([A-Z]{1,3}[0-9]{1,2})\s*[(\uff08]検索結果の要約のみで本文未確認[)\uff09]\]"), "[\\1]\uff08検索結果の要約のみで本文未確認\uff09"),
 ]
 
 
@@ -318,10 +399,13 @@ def tidy(cell):
 def appendix_a(notes_dir):
     sheets, problems = load_facts(notes_dir)
     out = []
-    out.append("対話に含まれる主張を1件ずつ、判定・正しい事実・その後の変化・出典の順に示す。判定は対話の基準日(2026-11-13 ごろ)時点の事実に照らしたもので、「分析材料」は正誤の判定対象ではなく、分析の裏付けとして集めた事実を指す。出典の後ろの括弧は資料の日付。「一次」は当事者の開示(SEC提出書類、会社発表、官公庁の公表物)、「二次」は報道やデータサービスを指す。英字と数字の短い記号(例: N1、AN2、X4)は主張の整理番号で、第3章の一覧と対応する。")
+    out.append("対話に含まれる主張を1件ずつ、判定・正しい事実・その後の変化・出典の順に示す。判定は対話の基準日(2026-11-13 ごろ)時点の事実に照らしたもので、「分析材料」は正誤の判定対象ではなく、分析の裏付けとして集めた事実を指す。出典の後ろの括弧は資料の日付。「一次」は当事者の開示(SEC提出書類、会社発表、官公庁の公表物)、「二次」は報道やデータサービスを指す。英字と数字の短い記号(例: N1、AN2、X4)は主張の整理番号で、3章の一覧と対応する。")
     out.append("")
     for s in sheets:
         keys = parse_keytable(s["keytable"])
+        KEY_LABELS.clear()
+        KEY_LABELS.update(parse_keylabels(s["keytable"]))
+        start_len = len(out)
         out.append(f"### {s['title']}")
         out.append("")
         need_table = False
@@ -339,6 +423,9 @@ def appendix_a(notes_dir):
             src = tidy(r["sources"])
             if src and src not in ("—", "-"):
                 resolved = linkify(resolve_keys(src, keys, bare=True))
+                one = r"\[[^\]\n]+\]\(https?://[^)\s]+\)"
+                resolved = re.sub(r"[((](" + one + r"(?:、" + one + r")*)[))]", r"\1", resolved)
+                resolved = re.sub(r"(\[[^\]\n]*(\d{4}-\d{2}-\d{2})[^\]\n]*\]\(https?://[^)\s]+\))\s*[((]\2[))]", r"\1", resolved)
                 out.append(f"- 出典: {resolved}")
                 if "](" not in resolved:
                     need_table = True
@@ -346,11 +433,10 @@ def appendix_a(notes_dir):
             if meta:
                 out.append(f"- {meta}")
             out.append("")
-        if need_table and s["keytable"]:
-            out.append("出典の略号(この分野):")
-            out.append("")
-            out.append(linkify(tidy(s["keytable"])))
-            out.append("")
+        block = re.sub(r"\[[^\]\n]+\]\(https?://[^)\s]+\)", "", "\n".join(out[start_len:]))
+        left = sorted({k for k in keys if re.search(r"(?<![A-Za-z0-9\-$/])" + re.escape(k) + r"(?![A-Za-z0-9\-])", block) and not any(r["id"] == k for sh in sheets for r in sh["rows"])})
+        if left:
+            problems.append(f"付録A {s['title']}: リンクにならなかった略号が残る: {', '.join(left[:12])}")
     return "\n".join(out).rstrip() + "\n", problems
 
 
@@ -392,7 +478,7 @@ def scenario_blocks(notes_dir):
 
 
 def appendix_b(narr, chg):
-    out = ["9章のシナリオについて、銘柄ごとの筋書き(確率は主観確率)、現在の株価に織り込まれている内容、投資の前提が崩れる条件を示す。数値の仮定と計算結果は9章の表を参照。", ""]
+    out = ["9章のシナリオについて、銘柄ごとの筋書き(確率は主観確率)、現在の株価に織り込まれている内容、投資の前提が崩れる条件を示す。数値の仮定と計算結果は9章の表を参照。「投資の前提が崩れる条件」の中には、基本シナリオが数年かけて起きると見込む変化(例: NVIDIAやBroadcomの粗利率の低下、メモリ価格の下落)と重なるものがある。そうした条件は、起きること自体ではなく、想定より早く、または深く起きた場合に、弱気シナリオへの移行を示す目印として読む。", ""]
     out.append(linkify(narr.strip("\n")))
     out.append("")
     if chg.strip():
