@@ -129,7 +129,7 @@
 1. Anthropic の機能別費用(S-1/A 注記8の転記、二次、確度 中): 2026年1–9月の売上原価 $4,812M(前年同期 $1,796M)、研究開発 $19,240M、販売・マーケティング $6,619M、一般管理 $3,831M。合計 $34,502M は目論見書の売上+営業損失と一致する(当方検算)。粗利率 85.5% は記事の計算で、会社の指標ではない。https://fourweekmba.com/ai-anthropic-s-1-85-5-gross-margin-up-from-29-4-a-year-ago/ (2026-11-06)。ファクトシートの「売上原価の開示はない」は損益計算書本体の話で、注記には機能別の表がある。
 2. 上記の一次での裏づけ(文言のみ、確度 高): 目論見書に「substantially all of the cost of revenue consists of compute and infrastructure expenses」、注記8への参照、計算資源は「a single, shared resource across all workloads」との記載がある。金額の表は読めた範囲にない。
 3. Anthropic の計算資源費の売上比は 2025年 Q1 251% → 2026年 Q2 48%(二次)。https://fourweekmba.com/ai-anthropics-compute-bill-fell-to-48-of-revenue-from-251/ (2026-10-26)。Q3 は当方計算で 58.2%(9,863÷16,956)に上がった。
-4. トークン単価(二次): Ramp の指数は3月のピーク $1.15 から 68 セントへ約 41% 下落。OpenAI は8月1日以降 38% 下落し 48 セント、廉価モデルを 80% 値下げ。Anthropic は 22% 下落し 90 セント(起点は未確認)、6月以降は 90 セント付近、8月に値下げを発表。https://fortune.com/2026/09/09/ai-compute-tokens-cheaper-boom/ (2026-09-09)。ファクトシートの「ピーク $1.22、−48%」(検索要約のみ)とは数字が違い、開いた記事を採った。
+4. トークン単価(二次): Ramp の指数は3月のピーク $1.15 から 68 セントへ約 41% 下落。OpenAI は8月1日以降 38% 下落し 48 セント、廉価モデルを 80% 値下げ。Anthropic は同じ 8月1日以降で 22% 下落し 90 セント、6月以降は 90 セント付近、8月に値下げを発表。https://fortune.com/2026/09/09/ai-compute-tokens-cheaper-boom/ (2026-09-09)。ファクトシートの「ピーク $1.22、−48%」(検索要約のみ)とは数字が違い、開いた記事を採った。
 5. AI 向け光トランシーバー市場の規模(第1節の TrendForce 資料、2026-04-20)。制約はレーザー部品の不足とされる。
 6. Gartner: AI-optimized IaaS 支出は 2026年に推論 $23.3B、学習 $19B(推論 55%)。https://www.gartner.com/en/newsroom/press-releases/2026-08-10-gartner-forecasts-worldwide-artificial-intelligence-optimized-iaas-spending-to-grow-96-percent-in-2026 (2026-08-10)。検索結果の要約のみで本文は未読、確度 低。
 7. 不採用: 「HBM は SK hynix の売上の 40% 超」「2Q26 の DRAM 市場 $154.7B」は検索要約のみで、NVIDIA の売上原価から置いた上限とも合わないので使っていない。

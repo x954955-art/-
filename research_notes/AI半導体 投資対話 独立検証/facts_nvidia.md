@@ -138,7 +138,7 @@
 規制・ガバナンス
 - 取締役会の独立調査(11/08 開始、継続中。独立委員会の設置と Wachtell Lipton の起用は 11/10 と CNBC が報道、二次: facts_market_timeline.md): Huang 氏と Megaspeed International Pte. Ltd. 元幹部の関係、同氏と従業員の関係、Ajay K. Puri 氏と Super Micro Computer 元営業責任者の関係、輸出管理規則違反の有無 [G6、G1]。
 - 内部統制: 統制環境(「appropriate tone at the top」の欠如、関係の未報告)と情報伝達(Speak Up Hotline の上申不備)の重要な欠陥。FY2026 10-K の ICFR 結論(経営者と PwC)と Q1・Q2 10-Q の開示統制の結論は「should no longer be relied upon」。過去の財務諸表の虚偽表示はないとする一方、追加の欠陥の可能性に言及。台湾での規制対象製品の出荷を再評価中 [G6]。
-- 当局: 会社資料で確認できるのは「ongoing government investigations and inquiries」(機関名なし)まで [G5]。SEC の調査(WSJ 11/17 が存在を初報、Reuters 11/20 が会計を焦点と報道)と司法省の召喚状(NBC 12/1)は報道のみ [R2、R7]。BIS による Megaspeed International Pte. Ltd. など 7 社の Entity List 追加は官報で確認できる(91 FR 76148、11/23 発効、11/25 掲載、https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23999.txt 、一次。facts_market_timeline.md、整合性監査 2026-12-06 で訂正)。
+- 当局: 会社資料で確認できるのは「ongoing government investigations and inquiries」(機関名なし)まで [G5]。SEC の調査(WSJ 11/17 が存在を初報、Reuters 11/20 が会計を焦点と報道)は報道のみ [R2、R7]。司法省の召喚状は報道の見出しだけを確認した(Yahoo Finance https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html 、本文は未読。第1次メモの「NBC 12/1」は出所を特定できず削除)。BIS による Megaspeed International Pte. Ltd. など 7 社の Entity List 追加は官報で確認できる(91 FR 76148、11/23 発効、11/25 掲載、https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23999.txt 、一次。facts_market_timeline.md、整合性監査 2026-12-06 で訂正)。
 - 復職の条件: National Security and Export Control Committee(独立取締役のみ)を新設、Chief Compliance Officer を探索 [G5]。
 - キーパーソン依存: 11/23 の +31.5% は時価総額で約 $954B。Huang 氏の持株は約 8.115億株(約3.4%、Form 4 は未読、二次)[R8]。
 - 辞任理由(二次): Jones 議長は「会社の基準に反する個人的行為の開示を受けた自発的辞任」と説明し、11/17 時点では復職させない意向を示していた [R1、R6]。
