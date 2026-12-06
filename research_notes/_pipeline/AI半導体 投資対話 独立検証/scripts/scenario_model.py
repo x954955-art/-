@@ -30,6 +30,11 @@ IN_JSON, PRICE_MD, OUT_MD = sys.argv[1], sys.argv[2], sys.argv[3]
 
 ORDER = {"bull": 0, "base": 1, "bear": 2}
 JP = {"bull": "強気", "base": "基本", "bear": "弱気"}
+FIELD_JP = {
+    "mult5": "5年後の倍率", "mult10": "10年後の倍率", "g1": "成長率(1〜5年)", "g2": "成長率(6〜10年)",
+    "prob": "確率", "dil1": "希薄化(1〜5年)", "dil2": "希薄化(6〜10年)",
+    "termMcap5M": "5年後の時価総額(百万)", "termMcap10M": "10年後の時価総額(百万)", "narrative": "筋書きの説明",
+}
 
 
 def load_prices(path):
@@ -373,7 +378,9 @@ def main():
         A("| 銘柄 | シナリオ | 項目 | 修正前 | 修正後 | 理由 |")
         A("|---|---|---|---:|---:|---|")
         for c in data["changeLog"]:
-            A(f"| {c.get('ticker', '')} | {c.get('scenario', '')} | {c.get('field', '')} | {c.get('from', '')} | {c.get('to', '')} | {c.get('reason', '')} |")
+            names = {co["ticker"]: co["name"] for co in data["companies"]}
+            cells = [names.get(c.get("ticker", ""), c.get("ticker", "")), JP.get(c.get("scenario", ""), c.get("scenario", "")), FIELD_JP.get(c.get("field", ""), c.get("field", "")), c.get("from", ""), c.get("to", ""), c.get("reason", "")]
+            A("| " + " | ".join(str(x).replace("|", "/").replace("\n", " ") for x in cells) + " |")
         A("")
 
     # 9. sensitivity
