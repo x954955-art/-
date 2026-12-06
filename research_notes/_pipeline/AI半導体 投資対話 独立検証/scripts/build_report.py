@@ -658,6 +658,35 @@ def cmd_patch(report_md, patches_json, log_json, notes_dir):
     print(json.dumps(res, ensure_ascii=False, indent=1))
 
 
+def cmd_regen(report_md, notes_dir):
+    """Refresh every mechanically generated block of an existing report from the notes."""
+    report = read(report_md)
+    done = {}
+    blocks, narr, chg, _probs = scenario_blocks(notes_dir)
+    for ph, blk in blocks.items():
+        name = PLACEHOLDERS[ph][0]
+        if blk is None:
+            done[name] = False
+            continue
+        inner = blk[len(GEN_START.format(name=name)):len(blk) - len(GEN_END.format(name=name))]
+        report, done[name] = replace_block(report, name, inner)
+    vt = verdict_table(notes_dir)
+    inner = vt[len(GEN_START.format(name="table-verdicts")):len(vt) - len(GEN_END.format(name="table-verdicts"))]
+    report, done["table-verdicts"] = replace_block(report, "table-verdicts", inner)
+    app_a, fact_problems = appendix_a(notes_dir)
+    report, done["appendix-a"] = replace_block(report, "appendix-a", app_a)
+    report, done["appendix-b"] = replace_block(report, "appendix-b", appendix_b(narr, chg))
+    src, n_src = sources_list(body_part(report))
+    report, done["sources"] = replace_block(report, "sources", src)
+    with open(report_md, "w", encoding="utf-8") as fh:
+        fh.write(report)
+    res = check(report, notes_dir)
+    res["regenerated"] = done
+    res["factSheetProblems"] = fact_problems
+    res["stats"]["sources"] = n_src
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+
+
 def main():
     cmd = sys.argv[1]
     if cmd == "tally":
@@ -666,6 +695,8 @@ def main():
         cmd_assemble(sys.argv[2], sys.argv[3], sys.argv[4])
     elif cmd == "patch":
         cmd_patch(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
+    elif cmd == "regen":
+        cmd_regen(sys.argv[2], sys.argv[3])
     elif cmd == "check":
         print(json.dumps(check(read(sys.argv[2]), sys.argv[3]), ensure_ascii=False, indent=1))
     else:
