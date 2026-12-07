@@ -484,7 +484,10 @@ def parse_keylabels(body):
             u = urls[i] if len(names) == len(urls) and len(names) > 1 else urls[0]
             labels[k] = make(u)
         for u in urls:
-            by_url.setdefault(norm_url(u), make(u))
+            page = site_page_label(u) if len(urls) > 1 else ""
+            if page and date:
+                page = f"{page}({date})"
+            by_url.setdefault(norm_url(u), page or make(u))
     return labels, by_url
 
 
@@ -609,6 +612,8 @@ def appendix_a(notes_dir):
                 resolved = linkify(resolve_keys(src, keys, bare=True))
                 one = r"\[[^\]\n]+\]\(https?://[^)\s]+\)"
                 resolved = re.sub(r"[((](" + one + r"(?:、" + one + r")*)[))]", r"\1", resolved)
+                several = r"[^()\[\]\n]{2,80}(?:\([^()\n]{0,24}\))?\(\[1\]\(https?://[^)\s]+\)(?:・\[\d+\]\(https?://[^)\s]+\))+\)"
+                resolved = re.sub(r"\((" + several + r")\)", r"\1", resolved)
                 resolved = re.sub(r"(\[[^\]\n]*(\d{4}-\d{2}-\d{2})[^\]\n]*\]\(https?://[^)\s]+\))\s*[((]\2[))]", r"\1", resolved)
                 out.append(f"- 出典: {resolved}")
                 if "](" not in resolved:

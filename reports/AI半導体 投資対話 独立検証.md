@@ -1331,7 +1331,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 
 - 項目: 上場後の事実
 - 確認した事実: $83 決定(11/18)、初日 始値 $111.50・高値 $115.10・安値 $92.72・終値 $97.17、総調達 約 $119.5B、終値安値 $81.91(11/24)、日中安値 $73.85(11/25)、12/4 終値 $126.00、Nasdaq-100 採用(12/21 取引開始前に発効)
-- 出典: [Anthropic Form 8-K(2026-11-25)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm)/ [Nasdaq 発表(2026-12-03)](https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html)/ (stockanalysis.com Anthropic の各ページ(2026-12-06)([1](https://stockanalysis.com/stocks/ant/statistics/)・[2](https://stockanalysis.com/stocks/ant/forecast/)・[3](https://stockanalysis.com/stocks/ant/history/)・[4](https://stockanalysis.com/stocks/ant/financials/)))(閲覧 2026-12-06)/ 株価データ(Yahoo Finance の終値、2026-12-06 取得)
+- 出典: [Anthropic Form 8-K(2026-11-25)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm)/ [Nasdaq 発表(2026-12-03)](https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html)/ stockanalysis.com Anthropic の各ページ(2026-12-06)([1](https://stockanalysis.com/stocks/ant/statistics/)・[2](https://stockanalysis.com/stocks/ant/forecast/)・[3](https://stockanalysis.com/stocks/ant/history/)・[4](https://stockanalysis.com/stocks/ant/financials/))(閲覧 2026-12-06)/ 株価データ(Yahoo Finance の終値、2026-12-06 取得)
 - 資料の種別: 一次+二次 / 確度: 高
 
 **O1 — 正確(報道ベース)**
@@ -1409,7 +1409,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 **M6 — 分析材料**
 
 - 項目: (背景)12/6 から 8 週間の予定
-- 確認した事実: 12/8〜9 FOMC ([FOMC カレンダー(2026-12-06 閲覧)](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm))、12/9 Broadcom 決算 ([Broadcom IR 決算日程(検索結果の表示のみ)](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026)) と Nvidia 10-Q の延長期限(規則からの推定)([NVIDIA Form NT 10-Q(2026-12-04)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm))、12/10 TSMC 11 月売上と米 CPI ([CMC Markets 週間予定(12/7 の週)](https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings))(検索結果の要約のみで本文未確認)、12/15・2027-01-05・01-19・02-02 Anthropic のロックアップ解除(最大 計 13.12 億株)([FourWeekMBA ロックアップ(424B4 を引用、2026-11-21)](https://fourweekmba.com/ai-lock-up-expiry-explained-anthropics-4-dates-worth-117b/))、12/17 Micron 決算 ([24/7 Wall St. メモリ価格(2026-12-03)](https://247wallst.com/investing/2026/12/03/is-the-memory-chip-boom-over-nand-prices-just-cracked/))、1 月 新議会・テキサス州新知事就任 ([TIKR Eaton 記事(更新 2026-11-09)](https://www.tikr.com/blog/eaton-lost-23-in-a-month-rbc-sees-58-upside-from-here))。詳細は本文の 11章
+- 確認した事実: 12/8〜9 FOMC ([FOMC カレンダー(2026-12-06 閲覧)](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm))、12/9 Broadcom 決算 ([Broadcom IR 決算日程(検索結果の表示のみ)](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026)) と Nvidia 10-Q の延長期限(規則からの推定)([NVIDIA Form NT 10-Q(2026-12-04)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm))、12/10 TSMC 11 月売上と米 CPI ([CMC Markets 週間予定(12/7 の週)](https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings))(検索結果の要約のみで本文未確認)、12/15・2027-01-05・01-19・02-02 Anthropic のロックアップ解除(最大 計 13.12 億株)([FourWeekMBA ロックアップ(424B4 を引用、2026-11-21)](https://fourweekmba.com/ai-lock-up-expiry-explained-anthropics-4-dates-worth-117b/))、12/17 Micron 決算 ([24/7 Wall St. メモリ価格(2026-12-03)](https://247wallst.com/investing/2026/12/03/is-the-memory-chip-boom-over-nand-prices-just-cracked/))、1 月 新議会・テキサス州新知事就任 ([TIKR Eaton 記事(更新 2026-11-09)](https://www.tikr.com/blog/eaton-lost-23-in-a-month-rbc-sees-58-upside-from-here))。主な予定は本文の 11章
 - その後の変化(〜2026-12-06): (予定のため該当なし)
 - 出典: [FOMC カレンダー(2026-12-06 閲覧)](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)、[NVIDIA Form NT 10-Q(2026-12-04)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)、[FourWeekMBA ロックアップ(424B4 を引用、2026-11-21)](https://fourweekmba.com/ai-lock-up-expiry-explained-anthropics-4-dates-worth-117b/)、[Anthropic FWP 日本向け目論見書英訳(2026-11-17)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm)、[24/7 Wall St. メモリ価格(2026-12-03)](https://247wallst.com/investing/2026/12/03/is-the-memory-chip-boom-over-nand-prices-just-cracked/)、[TIKR Eaton 記事(更新 2026-11-09)](https://www.tikr.com/blog/eaton-lost-23-in-a-month-rbc-sees-58-upside-from-here)
 - 資料の種別: 一次(Fed、NT 10-Q、FWP)+二次 / 確度: 日程 中〜高/ロックアップ株数 中
@@ -1526,7 +1526,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - 対話の主張: VRT 終値 $202.07、予想 PER 21.7x、EPS 成長 約 +74%
 - 正しい事実: 終値は一致。予想 PER 21.7x は stockanalysis の表示値と整合し、非 GAAP・今後 4 四半期の予想 EPS 約 $9.29 に対応する(定義は非公開で、逆算による推定。G1・Z1 と同じ基準)。「+74%」は GAAP 実績 PER 37.8x(EPS $5.35)÷ 非 GAAP 予想 PER の比で、基準が違う。同じ非 GAAP 基準では +38%(FY2027 $9.91 ÷ FY2026 $7.19)〜 +48%(今後 4 四半期 ÷ 調整後実績 約 $6.26、当方推定)
 - その後の変化(〜2026-12-06): 12/4 終値 $191.54(−5.2%)、GAAP 実績 PER 35.8x、予想 PER 20.6x。予想 EPS はほぼ不変
-- 出典: [stockanalysis.com の各銘柄ページ(Vertiv・Eaton・Alphabet・Amazon)(2026-12-06)](https://stockanalysis.com/stocks/vrt/statistics/)(同サイトの予想ページも参照、取得 2026-12-06)
+- 出典: [stockanalysis.com Vertiv 統計ページ(2026-12-06)](https://stockanalysis.com/stocks/vrt/statistics/)(同サイトの予想ページも参照、取得 2026-12-06)
 - 資料の種別: 二次 / 確度: 中(株価は高)
 
 **E1 — 一部誤り**
@@ -1534,7 +1534,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - 対話の主張: ETN 終値 $352.97、予想 PER 22.0x、EPS 成長 約 +60%
 - 正しい事実: 終値は一致。予想 PER 22.0x はデータサイトの表示値と整合する(非 GAAP・今後 4 四半期の予想 EPS 約 $16.05 に対応。定義は非公開で、G1・Z1 と同じ基準)。「+60%」は GAAP 実績 EPS $10.01(35.3x)との比較で、同じ非 GAAP 基準では +20%(FY2027 $16.49 ÷ FY2026 $13.77)〜 +24%(当方推定)。Q3 2026: 売上 $8,947M(+28%、organic +19%)、GAAP EPS $2.77、adj. EPS $3.68、通期 adj. EPS 見通し $13.70–13.80(GAAP $10.39–10.49)
 - その後の変化(〜2026-12-06): 12/4 終値 $342.78(−2.9%)、予想 PER 21.4x。11/3 以降の 8-K なし。Baird が目標 $485→$375(二次・日付未確認)。2027 年見通しは 2 月
-- 出典: [Eaton 8-K EX-99(2026-11-03)](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)、[stockanalysis.com の各銘柄ページ(Vertiv・Eaton・Alphabet・Amazon)(2026-12-06)](https://stockanalysis.com/stocks/etn/statistics/)
+- 出典: [Eaton 8-K EX-99(2026-11-03)](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)、[stockanalysis.com Eaton 統計ページ(2026-12-06)](https://stockanalysis.com/stocks/etn/statistics/)
 - 資料の種別: 一次(倍率は二次) / 確度: 高(倍率は中)
 
 **G1 — 概ね正確(定義・提供元に依存)**
@@ -1542,7 +1542,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - 対話の主張: GOOGL 終値 $295.77、予想 PER 21.5x
 - 正しい事実: 終値は一致。予想 PER 21.45x は今後 4 四半期の予想 EPS 約 $13.79 に相当し、データサイトの表示値と整合するが、定義は非公開で 11/13 時点の画面は再取得できない(NVIDIA など半導体 5 銘柄の予想 PER と同じ基準で判定)。GAAP 実績 EPS $19.12 → 15.5x は株式評価益で低く見える。Q3 2026: 売上 $127,577M(+25%)、営業利益 $40,576M(31.8%)、GAAP 希薄化後 EPS $2.12(株式評価損 $8.7B が −$0.55)、Cloud 売上 $30,709M(+103%)、設備投資 $51,355M、FCF −$9,065M(TTM +$19,747M)。**1–9 月に自社株買いゼロ、ATM で普通株 $42.9B、強制転換型優先株 $19.1B、社債等 $85.2B を調達**
 - その後の変化(〜2026-12-06): 12/4 終値 $285.39(−3.5%)、予想 PER 20.8x。11/19 Anthropic 上場(ANT 12/4 終値 $126.00)。11/24 C$6B 社債。11/30 に +7.35%
-- 出典: [Alphabet Q3 2026 リリース(PDF)(2026-10-28)](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf)、[Alphabet 8-K(C$ 社債)(2026-11-24)](https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm)、[stockanalysis.com の各銘柄ページ(Vertiv・Eaton・Alphabet・Amazon)(2026-12-06)](https://stockanalysis.com/stocks/googl/statistics/)
+- 出典: [Alphabet Q3 2026 リリース(PDF)(2026-10-28)](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf)、[Alphabet 8-K(C$ 社債)(2026-11-24)](https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm)、[stockanalysis.com Alphabet 統計ページ(2026-12-06)](https://stockanalysis.com/stocks/googl/statistics/)
 - 資料の種別: 一次(倍率は二次) / 確度: 高(倍率は中)
 
 **Z1 — 概ね正確(定義・提供元に依存)**
@@ -1550,7 +1550,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - 対話の主張: AMZN 終値 $266.66、予想 PER 27.0x
 - 正しい事実: 終値は一致。予想 PER 26.97x は今後 4 四半期の予想 EPS 約 $9.89 に相当し、データサイトの表示値と整合するが、定義は非公開で 11/13 時点の画面は再取得できない(NVIDIA など半導体 5 銘柄の予想 PER と同じ基準で判定)。GAAP 実績 EPS $12.37 → 21.6x は Anthropic 評価益で低く見える。Q3 2026: 売上 $201.9B(+12%)、営業利益 $28.1B、GAAP 希薄化後 EPS $1.89、AWS 売上 $46.0B(+39%)/ 営業利益 $17.8B、TTM FCF −$42.4B、2026 年現金設備投資 約 $220B
 - その後の変化(〜2026-12-06): 12/4 終値 $254.52(−4.6%)、予想 PER 25.7x。12/4 に 0.75% 転換社債 $13.0B(満期 2030-01-15)を発行。re:Invent(11/30〜12/4、[AWS の re:Invent 公式ページ](https://aws.amazon.com/events/reinvent/faqs/))
-- 出典: [Amazon Q3 2026 リリース(2026-10-29)](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx)、[Amazon 8-K(転換社債)(2026-12-04)](https://www.sec.gov/Archives/edgar/data/0001018724/000110465926134848/tm2631152d1_8k.htm)、[stockanalysis.com の各銘柄ページ(Vertiv・Eaton・Alphabet・Amazon)(2026-12-06)](https://stockanalysis.com/stocks/amzn/statistics/)
+- 出典: [Amazon Q3 2026 リリース(2026-10-29)](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx)、[Amazon 8-K(転換社債)(2026-12-04)](https://www.sec.gov/Archives/edgar/data/0001018724/000110465926134848/tm2631152d1_8k.htm)、[stockanalysis.com Amazon 統計ページ(2026-12-06)](https://stockanalysis.com/stocks/amzn/statistics/)
 - 資料の種別: 一次(倍率は二次) / 確度: 高(倍率は中)
 
 **X4 — 分析材料**
@@ -1737,7 +1737,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - 対話の主張: 2026 年 8 月、Anthropic が自社チップ設計チームを設置すると報道
 - 正しい事実: 2026-08-05、Business Insider への声明と求人(年俸 $320,000〜$485,000)で Anthropic が社内シリコンチームの組成を認めた。「multi-chip approach」を続け、AWS・Google・Nvidia・AMD が中核。前段: Reuters 2026-04-09(検討段階、専任チームなし)、The Information 2026-07-02(Samsung と製造協議)。製造先・ノード・時期は未公表。公式リリースはない
 - その後の変化(〜2026-12-06): 11/3(11/13 より前): The Information が「約 15 人のチームが Claude を設計に利用」と報道。11/14 以降の公式発表なし
-- 出典: [Unite.AI、2026-08-05](https://www.unite.ai/anthropic-confirms-it-is-building-an-in-house-silicon-team-for-claude/) ; [The Next Web、2026-08-05](https://thenextweb.com/news/anthropic-in-house-chip-team-custom-silicon-claude) ; [Yahoo Finance、2026-04-09](https://finance.yahoo.com/sectors/technology/articles/exclusive-anthropic-weighs-building-own-230013504.html)
+- 出典: [Unite.AI、2026-08-05](https://www.unite.ai/anthropic-confirms-it-is-building-an-in-house-silicon-team-for-claude/) ; [The Next Web、2026-08-05](https://thenextweb.com/news/anthropic-in-house-chip-team-custom-silicon-claude) ; [Reuters(Yahoo Finance 掲載)、2026-04-09](https://finance.yahoo.com/sectors/technology/articles/exclusive-anthropic-weighs-building-own-230013504.html)
 - 資料の種別: 二次(2 媒体以上。Business Insider の原文は未確認) / 確度: 中
 
 **D5 — 正確(NVIDIA の GPU も使用。AMD は 2026-08-05 の声明で中核の供給者として言及)**
@@ -1897,7 +1897,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 
 ### Anthropic(ANT)
 
-- 起点値の出典: FY2026(暦年)予想売上(百万ドル)、コンセンサス平均(stockanalysis/S&P Global、2026-12-06取得、22名、$50.0〜57.5B)。直近12か月GAAP売上$35,282Mは急成長で実勢を下回り、ランレート$81B(10/31、直近28日の外挿)は通年売上ではないため、進行中の会計年度の予想を採用 — [stockanalysis.com Anthropic の各ページ(2026-12-06)](https://stockanalysis.com/stocks/ant/forecast/)
+- 起点値の出典: FY2026(暦年)予想売上(百万ドル)、コンセンサス平均(stockanalysis/S&P Global、2026-12-06取得、22名、$50.0〜57.5B)。直近12か月GAAP売上$35,282Mは急成長で実勢を下回り、ランレート$81B(10/31、直近28日の外挿)は通年売上ではないため、進行中の会計年度の予想を採用 — [stockanalysis.com Anthropic 予想ページ(2026-12-06)](https://stockanalysis.com/stocks/ant/forecast/)
 - **強気(15%)**: 業務への組み込みで単価が保たれ2〜3社の寡占に。FY2031売上は約$550B(ランレートの6.8倍)。倍率は純利益率27%×PER30倍、10年目は27%×22倍。売上$50B超で年20%超成長は0.9%という基準率を大きく超える仮定なので確率を低く置いた。
 - **基本(50%)**: FY2027はコンセンサス$131B、その後は成長率が年々下がりFY2031に約$320B。学習への再投資が続き倍率は純利益率18%×PER25倍、10年目は20%×20倍。株式報酬で希薄化は年2%。成長は基準率の外だが、出発点の倍率が高い。
 - **弱気(35%)**: 単価下落とモデルの同質化で売上はFY2031に約$180Bで頭打ち。年約$106Bの計算資源の約束を支えられず、条件変更と低い株価での増資(希薄化年5%)。倍率は純利益率12%×PER20倍、10年目は15%×18倍。高PSRのIPOの基準率と整合する。
