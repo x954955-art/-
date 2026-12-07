@@ -31,7 +31,7 @@
 
 **手法の欠陥(3.4)。** 「必要EPS成長率」の表は、予想PERと任意に置いた5年後PERの比の言い換えにすぎない。Anthropicの「年36%成長が必要」は、起点、希薄化、要求リターンをすべて低く出る側に置いた下限である。中小型株の売上倍率は分母の期間が揃わず、「5年で10倍」(年率58.5%)には成功確率と希薄化が入っていない。「割安さはNVIDIA」「CAMT・ACMRはバランスが良い」は、これらの計算からは導けない。
 
-**利益構造(5章)。** 【事実】第三者が確認したAI主導設計の実チップは、調べた範囲で1件もない。【判断】仮定が実現した場合に残りやすいのは、検証と認証という「正しさの保証」と、EUV(極端紫外線)露光(ASML)や先端量産(TSMC)の構造的な製造障壁である。HBM(AIチップ用の積層メモリ)、先端パッケージ、光モジュール、電力機器の高い利益率は、増設で解消しうる不足に由来する。利益の最大の移動先は、需要と資金を持つ大口の買い手(大手クラウドと最大手のモデル開発会社)とみる。ただし買い手がその分を自社の利益として保てるとは限らず、値下げを通じて最終顧客に渡る部分が大きいとみる(6章)。最強の反論は、AIが検証と製造プロセス開発も自動化すれば両方の障壁が薄れる、である。
+**利益構造(5章)。** 【事実】第三者が確認したAI主導設計の実チップは、調べた範囲で1件もない。【判断】仮定が実現した場合に残りやすいのは、検証と認証という「正しさの保証」と、EUV(極端紫外線)露光(ASML)や先端量産(TSMC)の構造的な製造障壁である。HBM(AIチップ用の積層メモリ)、先端パッケージ、光モジュール、電力機器の高い利益率は、増設で解消しうる不足に由来する(光通信と電力・冷却設備は5.6)。利益の最大の移動先は、需要と資金を持つ大口の買い手(大手クラウドと最大手のモデル開発会社)とみる。ただし買い手がその分を自社の利益として保てるとは限らず、値下げを通じて最終顧客に渡る部分が大きいとみる(6章)。最強の反論は、AIが検証と製造プロセス開発も自動化すれば両方の障壁が薄れる、である。
 
 **価値の帰属(6章)。** 【事実】利益は今のところチップとメモリにあり、AnthropicもOpenAIも営業赤字である(OpenAIは報道ベース)。【判断】両社が生む価値の過半は、計算資源の供給者と、値下がりの恩恵を受ける顧客に渡るとみる。最強の反論はAnthropicの実績で、計算資源費の売上比は160%から56.6%に下がり、営業キャッシュフローは黒字である。
 
@@ -396,10 +396,10 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 | 先端製造(TSMC、ASML) | TSMCの2026年7〜9月期は粗利率66.4%、7nm以下がウエハー売上の79%([TSMC 決算資料, 2026-10-15](https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm)) | 設計できる企業が増えても量産できる工場は増えない。AIが製造プロセス開発を速める定量データは不明 | 歩留まりの学習、投資規模、EUV(極端紫外線)露光装置の独占 | 構造的に残る。少数顧客の投資に依存して循環 |
 | 先端パッケージと試験 | CoWoS(TSMCの先端パッケージ方式)は月13万枚超から2027年目標の月20万枚へ。最大20%の値上げを検討(D8、報道ベース) | チップの種類が増えれば検査と試験の品種も増える、という筋は通るが実証はない | 増設で解消する種類の不足。小型の装置株は顧客と地域が集中(8章) | 当面は供給側、増設後は顧客側 |
 | HBM(AIチップ用の積層メモリ) | 売上シェア(2026年4〜6月)はSK hynix 50%(1年前64%)、Samsung 33%、Micron 18%(D8、調査会社推計) | GPUでもASICでも使うので勝敗に中立。ただしHBMを使わない推論チップも出た(AWS Trainium3SR、D10、報道ベース) | 3社寡占と積層の量産技術。首位のシェアは1年で14ポイント低下 | 現在はメモリ側が強い。循環で最も振れる |
-| 光接続 | 光モジュールのAAOIはGAAP粗利率28.2%で、増資を繰り返す(AA1 正確) | チップの種類が増えるほど接続の規格と部品が重要になる | 顧客の認定、レーザーの内製、信号処理チップの調達 | 数量は増える。利益は組立てより部品の側 |
-| 電力・冷却 | Vertivの2026年7〜9月期は売上+61%、受注+100%超(V1 正確) | 電力が制約なら、どのチップが勝っても需要は同じ。効率向上が総需要を増やすか減らすかは不明 | 納期、認証、保守網。増産と規制で変わる | 当面は供給側。投資の小休止で振れる |
+| 光接続 | 光モジュールのAAOIはGAAP粗利率28.2%で、増資を繰り返す(AA1 正確) | チップの種類が増えるほど接続の規格と部品が重要になる | 顧客の認定、レーザーの内製、信号処理チップの調達 | 数量は増える。利益は組立てより部品の側(5.6) |
+| 電力・冷却 | Vertivの2026年7〜9月期は売上+61%、受注+100%超(V1 正確) | 電力が制約なら、どのチップが勝っても需要は同じ。効率向上が総需要を増やすか減らすかは不明 | 納期、認証、保守網。増産と規制で変わる | 当面は供給側。投資の小休止で振れる(5.6) |
 
-企業別の数値シナリオは9章に置いた。
+光接続と電力・冷却の2行は5.6で詳しく述べる。企業別の数値シナリオは9章に置いた。
 
 ### 5.3 因果の連鎖と反論
 
@@ -441,6 +441,36 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 | 妥当 | 高性能なチップの設計とNVIDIAの事業を超えることを区別した。CUDAを層に分け、通信と運用実績を残りやすいとした。自社申告のベンチマークに独立検証がないと断った |
 | 誤りまたは誤解を招く | AI設計が「すでに現実」という表現と、1.9倍の公表月。「開発期間の短縮で新規参入が増える」(9か月はBroadcomの基盤の上での一区間で、新規参入の実例は確認できない)。物理的な制約を持つ企業をまとめて耐久性が高いとした点(構造的な障壁と循環的な不足の混同)。粗利益が0.88倍になるモデルは、シェア60%が相対値か絶対値かで符号が変わる(元のシェアが85%なら1.04倍) |
 | 未証明 | AIによる移植が乗り換え費用を実質的に消すか。カスタムASICが総費用でNVIDIAより安いか。チップの多様化が検査・試験の小型株の利益を増やすか |
+
+### 5.6 光通信と電力・冷却設備に残る利益構造
+
+5.2の表の「光接続」と「電力・冷却」の2行を補う。どちらの層もチップの勝敗には中立だが、利益の残り方は違う【判断】。
+
+#### 光通信:数量は増えるが、利益は認定を通った部品に寄る
+
+【事実】主力は差し込み型の光モジュール(装置に抜き差しする光の送受信部品)である。Applied Optoelectronics(AAOI)は2026年7〜9月期に上位3社が売上の92%を占め(売上の41%はケーブルテレビ用機器)、GAAP粗利率は28.2%、1〜9月の設備投資と前払いは売上の1.81倍で、2026年に増資枠を4本設けた(8.1、8.3)。顧客のAmazonには、購入額に応じて権利が確定するワラント(新株を買う権利)を最大約795万株分、行使価格$23.70で渡している([AAOI 10-Q, 2026-11-05](https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm))。同社の説明では、内製するレーザー単体の粗利率は60%超である。DSP(信号処理チップ)は外部調達で、その供給の制約から最新世代の1.6T製品(毎秒1.6テラビットの光モジュール)は受注約$415Mに対し10〜12月期に$50〜70Mしか出荷できない。長期供給契約は、価格の譲歩と、市場価格が上がっても価格を据え置くことを代償にしている。CPO(光部品をスイッチ用チップと同じパッケージに載せる方式)などに向けたレーザーは4〜5社と認定作業中で、前払いから量産品の納入まで18〜24か月かかる(同社説明の4点は二次情報、[GuruFocus, AAOI説明会要旨, 2026-11-07](https://www.gurufocus.com/news/9183963/applied-optoelectronics-inc-aaoi-q3-2026-earnings-call-highlights-record-revenue-return-to-gaap-profitability-and-a-15-billion-hyperscale-lta))。POETに量産の実績はない(8.3)。
+
+【推論】光接続はGPUにもASICにも要り、どのチップが勝つかに中立である(6.2)。チップの種類が増えれば接続の規格と部品の重要度は上がるが(5.2)、本数を決めるのは設置されるチップの総量で、これは設計の速さより設備投資と電力で決まる。DSPはそれ自体がチップなので、仮定が成り立てば設計の希少性は下がる。レーザーの量産、顧客による認定、増産の資金は設計の外にある。
+
+利益を動かす要因は2つある。【事実】CPOなど新方式の部品(光エンジン)は2027年が検証の年で、2028年に6,290万個(2027年の約18倍)と予測される(二次情報、[Crypto Briefing, TrendForce予測の報道, 2026-12-04](https://cryptobriefing.com/trendforce-cpo-npo-optical-engines-2028/))。【推論】普及すれば差し込み型の組立ては数量を失い、価値はスイッチ用チップ、レーザー、パッケージに寄る可能性が高い。もう1つは顧客の投資の急減で、付録BのAAOIの弱気はこれを置く。
+
+【判断】数量は顧客の投資が続く限り伸びる。利益は認定を通った部品に寄り、交渉力は部品の供給者と大口の顧客にある。レーザー単体と全社(ケーブルテレビ用機器を含む)の粗利率の差、価格譲歩つきの契約、顧客に渡したワラントが示唆するとおり、組立ての取り分は薄く、増資で増産を賄う構図が続くとみる。ただし根拠はAAOI 1社で、部品の不足も増設で解消しうる(5.3)。AI向け光トランシーバーの市場は2026年に$26Bと予測される(6.1)。6.2の概算では、光接続が4分類の粗利益に占める比率は現在の2–3%から5〜10年後の基本で5–10%に上がるが、4分類で最小のままである。最も強い反論は、新方式の本格的な量産は予測でも2028年からで、レーザーを内製する企業は増産が一巡すれば部品の利益を取り込める、である。AAOIの粗利率が30%台後半に上がり、営業キャッシュフローの黒字と増資の停止が重なれば見方を改める。
+
+不明: 競合(InnoLight、Eoptolink、Coherent、Lumentumなど)のシェアと利益率、DSPとスイッチ用チップの供給者の取り分、CPOが単価に与える影響。各社の年次報告と調査会社の原資料で確かめられる。
+
+#### 電力・冷却設備:事業の土台は残るが、いまの利益率は不足期の価格を含む
+
+【事実】Vertivの2026年7〜9月期は調整後営業利益率25.2%で、GAAPの営業利益率は2022年の4.0%から直近12か月の21.1%に上がった(後者は二次情報、7.11)。Eatonは同じ期のセグメント利益率(各事業部門の営業利益の合計を売上で割った値)が25.3%で([Eaton Form 8-K 決算, 2026-11-03](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm))、データセンター受注(12か月)は+101%、電気部門の受注残は$20B超、増産は25件中18件を終え、7〜9月期は値上げがコスト増を金額で上回った(説明会発言は二次情報、[stockanalysis.com, Eaton説明会書き起こし, 2026-11-03](https://stockanalysis.com/stocks/etn/transcripts/721435-q3-2026/))。Eatonは買収で冷却に参入した。大手クラウド4社の設備投資は2026年見通しで計$720〜740B(定義は不統一、9.8)で、Amazonは直近12か月、Alphabetは7〜9月期のフリーキャッシュフローが赤字である(6.1)。
+
+【推論】需要はこの設備投資に左右される。電力が制約である間は設置量は電力で決まり、チップが安く多様になっても、どのチップが勝っても、需要は変わらない(5.2)。AI設計が効くとすれば電力あたりの処理量を通じてだが、必要な電力が減るのか、計算への需要が増えて電力が制約であり続けるのかは不明である。機器の設計はAIで速くなりうるが、工場の増設、規格の認証、保守網は設計の外にある。
+
+利益を動かす要因は3つある。【事実】第1は投資の小休止で、Microsoft(6月期)、Alphabet、Amazon、Metaの設備投資合計は2019年に+8%(前年は+60%)、2023年に−7%だった([SEC XBRL companyfacts(Alphabetほか), 2026-12-06取得](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json))。付録BのVertivの弱気は3〜6割の減少を置く。第2は規制と電力網である。TrendForceは2027年のAIサーバー出荷の見通しを下げ(6.2)、背景に米国の新しい輸出規則、中間選挙後の不確実性、州のデータセンター規制が2028年に強まる可能性を挙げた([TrendForce, 2026-12-04](https://www.trendforce.com/presscenter/news/20261204-13338.html))。建設規制の懸念で、Vertiv株は11/4に−12.9%、11/5に−14.0%下げた(値動きはYahoo Financeの終値による。因果は報道ベース。4.4、付録AのM1)。送電の遅れで開業が2028年にずれた施設もある(Edged Computeのシカゴ施設。報道ベース、[Reuters の分析(AOL 転載), 2026-12-02](https://www.aol.com/articles/analysis-ai-debt-selloff-exposes-050257000.html))。【推論】第3は増産で、能力がそろえば価格は平常に戻る。
+
+【判断】残るのは保守網、認証、広い製品群という事業の土台である。Vertivの利益率の上昇分は不足期の価格を含むとみられ(7.11)、5.3でいう増設で解消する希少性に当たる。電力網や商業建築にも分散するEatonは振れが小さいとみる。最も強い反論は、増設には数年かかって不足が長引きうること(5.3)、液冷化(液体による冷却への移行)で1MWあたりの搭載額と保守収入が増え、電力網の更新はAIと独立に続くことである。顧客の投資が小休止してもVertivが調整後利益率20%超を保てば見方を改める。
+
+不明: 機器、据付け、保守別の利益、顧客別の売上比率、競合とのシェア、Vertivの受注残(今後は非開示)と利益率上昇への価格の寄与、Eatonのデータセンター売上比率、顧客による電源方式の自社設計の広がり、変圧器と配電盤の納期と増設の時期(検索結果の要約でしか確認できていない)。一部は2027年2月の両社の見通しと年次報告、大手クラウドの2027年1〜2月の決算で確かめられる。
+
+【事実(計算結果)】9章の5年の期待年率は、Vertiv +1.4%、Eaton +3.1%、Applied Optoelectronics −4.6%、POET Technologies −3.2%で、4社とも米10年国債利回り約5.0%を下回る(9.4)。9.6では、VertivとEatonは仮定しだいで5.0%を上回り、AAOIとPOETはどの列でも届かない。【推論】「層に利益が残る」と「2026-12-04の株価で上場株が魅力的である」は別の命題で、後者は起点の倍率と希薄化にも左右される。数値は主観確率による計算で、売買の推奨ではない。
 
 ## 6. 学習・推論の利益配分と、価値は誰に帰属するか
 
@@ -2018,7 +2048,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 ## 出典一覧
 
 <!-- generated:start sources -->
-本文(第1〜11章)で引用した資料 117 件を、発行元のドメイン別に示す。リンクの文言は本文での表記で、文脈に依存する表記(「同」など)は資料名に置き換えた。主張ごとの出典は付録Aを参照。
+本文(第1〜11章)で引用した資料 121 件を、発行元のドメイン別に示す。リンクの文言は本文での表記で、文脈に依存する表記(「同」など)は資料名に置き換えた。主張ごとの出典は付録Aを参照。
 
 **sec.gov**(38件)
 
@@ -2045,23 +2075,23 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - [ACM Research Form 8-K 添付、2026-11-24](https://www.sec.gov/Archives/edgar/data/1680062/000162828026075712/recordsofinvestorrelatio.htm)
 - [Cadence 決算リリース, 2026-10-26](https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm)
 - [Anthropic FWP, 2026-11-12](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm)
+- [AAOI 10-Q, 2026-11-05](https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm)
+- [Eaton Form 8-K 決算, 2026-11-03](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)
 - [ASML Form 6-K 財務諸表, 2026-10-14](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm)
 - [ASML Investor Day リリース, 2024-11-14](https://www.sec.gov/Archives/edgar/data/937966/000093796624000024/pressreleaseinvestorday2024.htm)
 - [Broadcom Form 10-Q, 2026-09](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm)
 - [NVIDIA CFO Commentary, 2026-11-17](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm)
 - [Vertiv Form 10-Q, 2026-10-28](https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm)
-- [Eaton Form 8-K 決算, 2026-11-03](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)
 - [Camtek 20-F FY2025, 2026-03-19](https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm)
 - [ACM Research 10-K FY2025, 2026-03-02](https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm)
 - [ACM Research 10-Q, 2026-11-06](https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm)
 - [Aehr 10-K FY2026, 2026-07-27](https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm)
-- [AAOI 10-Q, 2026-11-05](https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm)
 - [POET 中間財務諸表, 2026-11-16](https://www.sec.gov/Archives/edgar/data/1437424/000149315226051994/ex99-1.htm)
 - [SOPHiA MD&A, 2026-11-03](https://www.sec.gov/Archives/edgar/data/1840706/000184070626000350/sophiageneticssaex992q32026.htm)
 - [SOPHiA プレスリリース, 2026-11-03](https://www.sec.gov/Archives/edgar/data/1840706/000184070626000350/sophiageneticssaex993q32026.htm)
 - [ASML 決算説明資料、2026-10-14](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm)
 
-**stockanalysis.com**(13件)
+**stockanalysis.com**(14件)
 
 - [stockanalysis.com Vertiv(2026-12-06)](https://stockanalysis.com/stocks/vrt/statistics/)
 - [stockanalysis.com Eaton(2026-12-06)](https://stockanalysis.com/stocks/etn/statistics/)
@@ -2073,6 +2103,7 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - [stockanalysis.com Alphabet(2026-12-06)](https://stockanalysis.com/stocks/googl/statistics/)
 - [stockanalysis.com Amazon(2026-12-06)](https://stockanalysis.com/stocks/amzn/statistics/)
 - [stockanalysis 株価履歴、2026-12-06 閲覧](https://stockanalysis.com/stocks/ant/history/)
+- [stockanalysis.com, Eaton説明会書き起こし, 2026-11-03](https://stockanalysis.com/stocks/etn/transcripts/721435-q3-2026/)
 - [stockanalysis.com VRT Financials, 2026-12-06 取得](https://stockanalysis.com/stocks/vrt/financials/)
 - [stockanalysis.com Camtek予想, 2026-12-06取得](https://stockanalysis.com/stocks/camt/forecast/)
 - [stockanalysis.com、2026-12-06取得](https://stockanalysis.com/stocks/aehr/statistics/)
@@ -2111,6 +2142,11 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 - [FourWeekMBA(Bloomberg を引用)、2026-12-04](https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/)
 - [FourWeekMBA、2026-11-21](https://fourweekmba.com/ai-lock-up-expiry-explained-anthropics-4-dates-worth-117b/)
 - [FourWeekMBA(目論見書注記の転記), 2026-11-06](https://fourweekmba.com/ai-anthropic-s-1-85-5-gross-margin-up-from-29-4-a-year-ago/)
+
+**data.sec.gov**(2件)
+
+- [SEC XBRL companyfacts(Alphabetほか), 2026-12-06取得](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json)
+- [SEC XBRL companyfacts, 2026-12-06取得](https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json)
 
 **federalregister.gov**(2件)
 
@@ -2162,9 +2198,9 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 
 - [CoinDesk, 2026-12-01](https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation)
 
-**data.sec.gov**(1件)
+**cryptobriefing.com**(1件)
 
-- [SEC XBRL companyfacts, 2026-12-06取得](https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json)
+- [Crypto Briefing, TrendForce予測の報道, 2026-12-04](https://cryptobriefing.com/trendforce-cpo-npo-optical-engines-2028/)
 
 **dataconomy.com**(1件)
 
@@ -2189,6 +2225,10 @@ OpenAI は非上場で株価がない。上場 16 銘柄のうち 15 銘柄が�
 **github.com**(1件)
 
 - [triton-lang/triton README、2026-12-06閲覧](https://github.com/triton-lang/triton)
+
+**gurufocus.com**(1件)
+
+- [GuruFocus, AAOI説明会要旨, 2026-11-07](https://www.gurufocus.com/news/9183963/applied-optoelectronics-inc-aaoi-q3-2026-earnings-call-highlights-record-revenue-return-to-gaap-profitability-and-a-15-billion-hyperscale-lta)
 
 **investors.broadcom.com**(1件)
 
