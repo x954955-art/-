@@ -331,9 +331,29 @@ def publisher(url):
     return DOMAIN_NAMES[best] if best else dom
 
 
+SITE_TICKERS = {
+    "nvda": "NVIDIA", "tsm": "TSMC", "asml": "ASML", "avgo": "Broadcom", "000660": "SK hynix",
+    "googl": "Alphabet", "amzn": "Amazon", "vrt": "Vertiv", "etn": "Eaton", "camt": "Camtek",
+    "acmr": "ACM Research", "aehr": "Aehr", "aaoi": "Applied Optoelectronics", "poet": "POET",
+    "cbrs": "Cerebras", "soph": "SOPHiA", "ant": "Anthropic", "mu": "Micron",
+}
+SITE_PAGES = {"forecast": "予想", "statistics": "統計", "financials": "財務", "history": "株価履歴",
+              "transcripts": "説明会書き起こし", "": "概要"}
+
+
+def site_page_label(url):
+    """A readable name for a page of a data site whose URL carries the ticker and the page name."""
+    m = re.search(r"stockanalysis\.com/(?:stocks|quote/[a-z]+)/([A-Za-z0-9.\-]+)/?([a-z\-]*)", url)
+    if not m:
+        return ""
+    name = SITE_TICKERS.get(m.group(1).lower(), m.group(1).upper())
+    page = SITE_PAGES.get(m.group(2), m.group(2))
+    return f"stockanalysis.com {name} {page}ページ"
+
+
 def url_label(url):
     k = norm_url(url)
-    return URL_LABELS.get(k) or GLOBAL_URL_LABELS.get(k) or publisher(url)
+    return URL_LABELS.get(k) or GLOBAL_URL_LABELS.get(k) or site_page_label(url) or publisher(url)
 
 
 ONE_LINK = r"\[[^\]\n]+\]\(https?://[^)\s]+\)"
@@ -531,6 +551,7 @@ POINTER_SUBS = [
     (re.compile(r"、px〕"), "、株価データ〕"),
     (re.compile(r"(?<![A-Za-z0-9\-/._=〔])px(?![A-Za-z0-9\-/._=〕])"), "株価データ(Yahoo Finance の終値、2026-12-06 取得)"),
     (re.compile(r"[((]〔検〕中心[))]"), "(検索結果の要約が中心)"),
+    (re.compile(r"[((]どちらも〔検〕[))]"), "(どちらも検索結果の要約のみで本文未確認)"),
     (re.compile(r"`?facts_nvidia\.md`?"), "NVIDIA の項"),
     (re.compile(r"`?facts_anthropic_openai\.md`?"), "Anthropic・OpenAI の項"),
     (re.compile(r"`?facts_market_timeline\.md`?"), "市場全体の項"),
@@ -602,7 +623,10 @@ def appendix_a(notes_dir):
         left = sorted({k for k in keys if re.search(r"(?<![A-Za-z0-9\-$/])" + re.escape(k) + r"(?![A-Za-z0-9\-])", block) and not any(r["id"] == k for sh in sheets for r in sh["rows"])})
         if left:
             problems.append(f"付録A {s['title']}: リンクにならなかった略号が残る: {', '.join(left[:12])}")
-    return "\n".join(out).rstrip() + "\n", problems
+    text = "\n".join(out).rstrip() + "\n"
+    text = re.sub(r"(\[[^\]\n]*検索結果[^\]\n]*\]\(https?://[^)\s]+\)\)?)\s*（検索結果の要約のみで本文未確認）", r"\1", text)
+    text = text.replace("（検索結果の要約のみで本文未確認）", "(検索結果の要約のみで本文未確認)")
+    return text, problems
 
 
 def verdict_table(notes_dir):
@@ -635,7 +659,7 @@ def scenario_blocks(notes_dir):
             blocks[ph] = None
             continue
         body = re.sub(r"^### ", "#### ", body, flags=re.M)
-        blocks[ph] = GEN_START.format(name=name) + "\n" + body.strip("\n") + "\n" + GEN_END.format(name=name)
+        blocks[ph] = wrap(name, body)
     narr = next((b for h, b in secs if h.startswith("## 7.")), "")
     chg = next((b for h, b in secs if h.startswith("## 8.")), "")
     probs = next((b for h, b in secs if h.startswith("## 0.")), "")
@@ -649,7 +673,7 @@ def appendix_b(narr, chg):
     if chg.strip():
         out.append("### 検討過程での仮定の修正記録")
         out.append("")
-        out.append("分析担当が提案した仮定を、過去の基準率と銘柄間の整合性に照らして審査した際の修正の記録。")
+        out.append("当初の仮定を、過去の基準率と銘柄間の整合性に照らして審査した際の修正の記録。")
         out.append("")
         out.append(chg.strip("\n"))
         out.append("")
@@ -723,7 +747,7 @@ def sources_list(body, notes_dir=None):
 
 
 def wrap(name, content):
-    return GEN_START.format(name=name) + "\n" + content.strip("\n") + "\n" + GEN_END.format(name=name)
+    return GEN_START.format(name=name) + "\n\n" + content.strip("\n") + "\n\n" + GEN_END.format(name=name)
 
 
 def replace_block(report, name, content):

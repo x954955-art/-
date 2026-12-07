@@ -159,7 +159,7 @@
 
 **800G・1.6T の状況(説明会、二次)**
 - 800G 売上 $47.5M(前期比ほぼ 4 倍)、400G 売上 $93.4M。長期供給契約(LTA)の顧客向けに最初の 1.6T 製品が認定済み。1.6T の受注は約 $415M あるが、DSP 不足で Q4 に出荷できるのは $50–70M。DSP の制約は 2027年Q1 に大きく改善する見込み — [GuruFocus 説明会要旨 2026-11-07](https://www.gurufocus.com/news/9183963/applied-optoelectronics-inc-aaoi-q3-2026-earnings-call-highlights-record-revenue-return-to-gaap-profitability-and-a-15-billion-hyperscale-lta)【開】
-- LTA: Tier 1 ハイパースケール顧客と 1.6T トランシーバーで 2026年6月〜2029年5月、想定売上 $1B–$1.5B、顧客の 1.6T 需要の 10% 以上を供給する約束。価格譲歩と価格固定が条件。2 件目の LTA は最終段階で「1 件目の約 5 倍」になりうると CEO — 同上【開】
+- LTA: Tier 1 ハイパースケール顧客と 1.6T トランシーバーで 2026年6月〜2029年5月、想定売上 $1B–$1.5B、顧客の 1.6T 需要の 10% 以上を供給する約束。代償(trade-offs)は価格譲歩と、市場価格が上がった場合の価格据え置き。2 件目の LTA は最終段階で「1 件目の約 5 倍」になりうると CEO — 同上【開】
 - 生産能力: 月 約 33 万個(Q2 末 約 20 万個)。800G+1.6T で 2026年末に月 50 万個超(従来の 65 万個から引き下げ、米国の電力・建設の遅れ)、2027年末に月 100 万個超。Q3 設備投資 $501M(うち前払い $142.8M)、Q4 はさらに増加 — 同上【開】、会社リリース【開】
 - 800G の最初の量産出荷は 2026年Q1 に大手ハイパースケール顧客向けに完了 — [検索結果(説明会報道の要約)](https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-aaoi-said-q3-001430222.html)【検】
 
@@ -283,7 +283,7 @@ Cerebras の強みは出力トークンの生成速度だが、最近は GPU に
 
 **AAOI・POET の競合と CPO**
 - AAOI が 10-K で挙げる競合: Coherent、Eoptolink、Foxconn Interconnect Technology、InnoLight、Intel、Lumentum、Mitsubishi、Molex、Source Photonics、Sumitomo Electric — [10-K(2025年度)](https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm)【開】
-- AAOI の説明会: レーザー製造の粗利率は 60% 超、NPO・CPO 向けレーザーで 4〜5 社と認定作業中(前払いから量産まで 18〜24 か月)、InP(インジウムリン)の供給は 2027年まで足りるが CPO/NPO の立ち上がりでは要注意、DSP は 2 社を認定済みで 3 社目を進行中 — [GuruFocus 2026-11-07](https://www.gurufocus.com/news/9183963/applied-optoelectronics-inc-aaoi-q3-2026-earnings-call-highlights-record-revenue-return-to-gaap-profitability-and-a-15-billion-hyperscale-lta)【開】(二次)
+- AAOI の説明会: レーザー製造の粗利率は 60% 超、NPO・CPO 向けレーザーで 4〜5 社と認定作業中(前払いから量産品の納入(volume delivery)まで 18〜24 か月)、InP(インジウムリン)の供給は 2027年まで足りるが CPO/NPO の立ち上がりでは要注意、DSP は 2 社を認定済みで 3 社目を進行中 — [GuruFocus 2026-11-07](https://www.gurufocus.com/news/9183963/applied-optoelectronics-inc-aaoi-q3-2026-earnings-call-highlights-record-revenue-return-to-gaap-profitability-and-a-15-billion-hyperscale-lta)【開】(二次)
 - AAOI の非GAAP 粗利率 28.7% は見通し(29–30.5%)を下回った。低採算の 400G の比率上昇が理由 — 同上【開】
 - CPO の動向(ブログ・集計サイト、裏付けなし): Broadcom Tomahawk 6「Davisson」は光接続の電力を挿抜型比で 70% 削減と主張、Nvidia は 2026年6月に Spectrum-X の CPO スイッチを出荷開始、800G 挿抜型は 16–17W に対し CPO エンジン+外部レーザーは 4–5W。2026〜2027年に挿抜型の需要を覆すことはないが、価値はシリコンフォトニクスとレーザーの層に集まるとの見方 — [Macroplane](https://macroplane.com/blog/photonics-stocks)【検】、[momoview](https://momoview.com/blog/en/posts/ai-optical-module-investment-landscape-2026-transceiver-demand-laser-scarcity-cpo-picks-and-shovels/)【検】
 - シェアの推計(同上、出所・算出方法の記載なし): InnoLight が 800G の世界シェア約 35%、InnoLight+Eoptolink が Nvidia の 800G 増分の約 60%、Coherent がトランシーバー全体で約 22%。Nvidia は 2026年3月に Coherent と Lumentum に計 $4B を出資(InP 能力の拡大目的)— 同上【検】

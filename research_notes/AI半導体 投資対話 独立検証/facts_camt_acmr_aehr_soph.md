@@ -33,7 +33,7 @@
 | S2 | SOPHiA Form 6-K Ex.99.2 MD&A(2026-11-03) | https://www.sec.gov/Archives/edgar/data/1840706/000184070626000350/sophiageneticssaex992q32026.htm |
 | S3 | SOPHiA Form 6-K Ex.99.1 中間財務諸表(2026-11-03) | https://www.sec.gov/Archives/edgar/data/1840706/000184070626000350/sophiageneticssaex991q32026.htm |
 | S4 | Schedule 13D/A aMoon(署名 2026-11-12) | https://www.sec.gov/Archives/edgar/data/1823758/000117891326005168/xslSCHEDULE_13D_X02/primary_doc.xml |
-| SA | stockanalysis.com(S&P Global 集計。2026-12-06 取得、二次)。銘柄ごとに /statistics/、/forecast/、/financials/balance-sheet/ | https://stockanalysis.com/stocks/camt/statistics/ (acmr / aehr / soph も同じ構成) |
+| SA | stockanalysis.com の銘柄別ページ(S&P Global 集計、2026-12-06 取得、二次)。銘柄ごとに /statistics/、/forecast/、/financials/balance-sheet/ | https://stockanalysis.com/stocks/camt/statistics/ (acmr / aehr / soph も同じ構成) |
 | ED | EDGAR 提出一覧(2026-12-06 閲覧) | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109138&type=&dateb=&owner=include&count=40 (CIK 0001680062 / 0001040470 / 0001840706 も同様) |
 | PX | price_data.md(Yahoo Finance chart API、2026-12-06 取得、二次) | 同フォルダ内 |
 
